@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Order_Date,Product,Category,Region,Sales,Quantity,Profit,Discount,Payment_Mode
+ORD-1001,CUST-355,2023-03-13,Bookshelf,Home & Furniture,East,912.0,5,262.86,0.2,Debit Card
+ORD-1002,CUST-433,2023-03-07,Face Cream,Beauty,North,135.0,3,26.41,0.1,Debit Card
+ORD-1003,CUST-408,2023-12-25,Foundation,Beauty,Central,107.1,3,28.76,0.15,PayPal
+ORD-1004,CUST-345,2023-10-11,Smartphone,Electronics,East,2376.0,5,308.03,0.1,Cash
+ORD-1005,CUST-298,2023-01-05,T-Shirt,Clothing,North,250.75,5,55.96,0.15,PayPal
+ORD-1006,CUST-128,2023-07-03,Smartwatch,Electronics,North,1493.4,3,129.01,0.05,Debit Card
+ORD-1007,CUST-312,2023-08-14,Lamp,Home & Furniture,East,665.55,3,89.26,0.15,Credit Card
+ORD-1008,CUST-268,2023-11-16,Office Chair,Home & Furniture,East,1170,5,203.8,0,UPI
+ORD-1009,CUST-207,2023-04-13,Foundation,Beauty,East,108.0,3,21.06,0.1,Credit Card
+ORD-1010,CUST-430,2023-08-31,Bookshelf,Home & Furniture,Central,760.75,5,81.64,0.15,UPI
+ORD-1011,CUST-116,2023-01-10,Lamp,Home & Furniture,Central,2261.0,5,599.98,0.05,Debit Card
+ORD-1012,CUST-175,2023-01-31,Foundation,Beauty,West,98.8,4,11.89,0.05,UPI
+ORD-1013,CUST-264,2023-07-22,Desk,Home & Furniture,South,150.45,1,43.94,0.15,Credit Card
+ORD-1014,CUST-118,2023-02-19,Sneakers,Clothing,North,364.8,3,56.45,0.05,Debit Card
+ORD-1015,CUST-427,2023-12-13,Foundation,Beauty,Central,135.0,3,21.66,0.1,UPI
+ORD-1016,CUST-238,2023-01-15,Desk,Home & Furniture,North,562.4,2,56.99,0.05,Credit Card
+ORD-1017,CUST-355,2023-06-16,Lipstick,Beauty,Central,152.0,2,28.21,0.2,PayPal
+ORD-1018,CUST-413,2023-05-26,Jacket,Clothing,West,62,1,18.17,0,UPI
+ORD-1019,CUST-219,2023-10-30,Perfume,Beauty,Central,160.8,3,44.26,0.2,Credit Card
+ORD-1020,CUST-165,2023-03-23,Jacket,Clothing,South,76.5,2,12.31,0.15,PayPal
+ORD-1021,CUST-334,2023-02-02,Jeans,Clothing,West,297.5,5,68.65,0.15,Debit Card
+ORD-1022,CUST-278,2023-07-28,Sweater,Clothing,North,359.1,3,28.61,0.05,Credit Card
+ORD-1023,CUST-286,2023-08-17,Smartwatch,Electronics,North,1957.0,4,150.11,0.05,UPI
+ORD-1024,CUST-122,2023-09-30,Smartwatch,Electronics,North,4195.2,4,1000.31,0.05,UPI
+ORD-1025,CUST-380,2023-06-15,Desk,Home & Furniture,Central,264.0,1,50.63,0.2,Credit Card
+ORD-1026,CUST-333,2023-09-19,Lipstick,Beauty,North,207.4,4,41.09,0.15,Credit Card
+ORD-1027,CUST-155,2023-07-16,Sofa,Home & Furniture,South,616,4,180.63,0,Credit Card
+ORD-1028,CUST-198,2023-04-13,Desk,Home & Furniture,East,1655,5,120.09,0,PayPal
+ORD-1029,CUST-275,2023-12-17,Smartwatch,Electronics,Central,3540.0,3,930.43,0.2,PayPal
+ORD-1030,CUST-107,2023-03-31,Lipstick,Beauty,South,186.2,2,16.51,0.05,Cash
+ORD-1031,CUST-177,2023-10-19,Shampoo,Beauty,North,54.0,3,7.14,0.1,UPI
+ORD-1032,CUST-426,2023-12-15,Office Chair,Home & Furniture,Central,625,5,97.39,0,Cash
+ORD-1033,CUST-302,2023-03-10,Desk,Home & Furniture,West,1030.75,5,112.22,0.05,PayPal
+ORD-1034,CUST-304,2023-01-14,Face Cream,Beauty,West,155.8,2,24.65,0.05,UPI
+ORD-1035,CUST-114,2023-12-07,Shampoo,Beauty,West,241.2,4,53.3,0.1,Credit Card
+ORD-1036,CUST-201,2023-11-19,Sweater,Clothing,West,68.0,1,8.38,0.15,Credit Card
+ORD-1037,CUST-377,2023-06-14,Shampoo,Beauty,West,196,2,38.02,0,Debit Card
+ORD-1038,CUST-384,2023-08-12,Foundation,Beauty,West,51.0,3,12.29,0.15,Credit Card
+ORD-1039,CUST-139,2023-07-11,Office Chair,Home & Furniture,Central,1273.95,3,112.78,0.05,Credit Card
+ORD-1040,CUST-204,2023-03-29,Lipstick,Beauty,Central,145.35,3,15.88,0.05,Debit Card
+ORD-1041,CUST-243,2023-12-08,Sweater,Clothing,West,73.6,2,21.47,0.2,Credit Card
+ORD-1042,CUST-268,2023-11-05,Jacket,Clothing,Central,505.75,5,32.38,0.15,Credit Card
+ORD-1043,CUST-382,2023-11-08,Bookshelf,Home & Furniture,South,280.5,5,38.53,0.15,PayPal
+ORD-1044,CUST-142,2023-12-04,Tablet,Electronics,East,375.7,2,20.74,0.15,Debit Card
+ORD-1045,CUST-209,2023-01-18,Jeans,Clothing,South,64.6,1,5.99,0.05,PayPal
+ORD-1046,CUST-208,2023-12-01,Sneakers,Clothing,South,80.0,4,9.99,0.2,Cash
+ORD-1047,CUST-387,2023-11-08,Office Chair,Home & Furniture,Central,675.0,5,103.72,0.1,Debit Card
+ORD-1048,CUST-499,2023-11-24,Perfume,Beauty,South,79.8,1,5.44,0.05,Cash
+ORD-1049,CUST-231,2023-10-01,Perfume,Beauty,South,283.5,5,28.15,0.1,Cash
+ORD-1050,CUST-440,2023-01-28,Shampoo,Beauty,East,270.0,4,70.03,0.1,UPI
+ORD-1051,CUST-393,2023-06-29,Smartphone,Electronics,Central,4784.0,5,551.04,0.2,Cash
+ORD-1052,CUST-178,2023-06-27,Office Chair,Home & Furniture,South,127.2,1,31.09,0.2,Cash
+ORD-1053,CUST-136,2023-06-15,Lamp,Home & Furniture,East,444,2,115.01,0,Credit Card
+ORD-1054,CUST-277,2023-10-16,Sofa,Home & Furniture,South,698.4,4,183.05,0.1,Cash
+ORD-1055,CUST-369,2023-11-09,Sweater,Clothing,South,100.3,1,29.4,0.15,PayPal
+ORD-1056,CUST-352,2023-05-19,Sneakers,Clothing,West,164.9,2,18.42,0.15,Debit Card
+ORD-1057,CUST-492,2023-09-09,Sweater,Clothing,North,119.0,1,25.41,0.15,UPI
+ORD-1058,CUST-136,2023-06-03,Sofa,Home & Furniture,Central,50.35,1,11.12,0.05,PayPal
+ORD-1059,CUST-213,2023-02-06,Perfume,Beauty,East,68.4,1,16.12,0.1,PayPal
+ORD-1060,CUST-430,2023-01-24,Tablet,Electronics,West,1734,3,343.2,0,PayPal
+ORD-1061,CUST-204,2023-12-01,Foundation,Beauty,South,105.4,4,12.3,0.15,Cash
+ORD-1062,CUST-496,2023-11-14,Sweater,Clothing,South,127.2,3,23.73,0.2,UPI
+ORD-1063,CUST-289,2023-10-21,Jacket,Clothing,North,224.1,3,51.15,0.1,Cash
+ORD-1064,CUST-483,2023-05-19,Jacket,Clothing,Central,267.75,3,79.12,0.15,Credit Card
+ORD-1065,CUST-165,2023-07-22,Lipstick,Beauty,West,90.0,2,20.13,0.1,PayPal
+ORD-1066,CUST-191,2023-01-30,Perfume,Beauty,Central,76.5,3,4.69,0.15,Credit Card
+ORD-1067,CUST-455,2023-03-31,Lipstick,Beauty,West,196.35,3,49.81,0.15,PayPal
+ORD-1068,CUST-343,2023-12-23,Foundation,Beauty,North,432.0,5,27.27,0.1,UPI
+ORD-1069,CUST-365,2023-03-11,Bookshelf,Home & Furniture,West,80.8,1,12.49,0.2,UPI
+ORD-1070,CUST-284,2023-12-30,Office Chair,Home & Furniture,East,981.6,3,102.34,0.2,UPI
+ORD-1071,CUST-457,2023-01-18,Laptop,Electronics,East,782.4,1,127.45,0.2,PayPal
+ORD-1072,CUST-495,2023-08-11,Lamp,Home & Furniture,Central,295.8,4,44.84,0.15,UPI
+ORD-1073,CUST-183,2023-05-24,Tablet,Electronics,North,1060.2,4,280.89,0.05,Credit Card
+ORD-1074,CUST-250,2023-03-15,Smartphone,Electronics,West,499.5,5,144.01,0.1,PayPal
+ORD-1075,CUST-479,2023-07-28,Shampoo,Beauty,South,145.8,2,36.48,0.1,Debit Card
+ORD-1076,CUST-185,2023-01-10,Lamp,Home & Furniture,West,335.75,1,49.99,0.15,Cash
+ORD-1077,CUST-328,2023-10-31,Sweater,Clothing,North,194.4,3,10.05,0.1,Credit Card
+ORD-1078,CUST-265,2023-09-28,Shampoo,Beauty,North,219,3,50.18,0,Cash
+ORD-1079,CUST-162,2023-09-13,Jacket,Clothing,South,203.4,2,17.99,0.1,Debit Card
+ORD-1080,CUST-141,2023-07-21,T-Shirt,Clothing,Central,79.8,3,18.85,0.05,Cash
+ORD-1081,CUST-326,2023-07-19,Lamp,Home & Furniture,North,171.0,1,38.73,0.05,Cash
+ORD-1082,CUST-404,2023-05-07,Perfume,Beauty,Central,364.5,5,91.41,0.1,UPI
+ORD-1083,CUST-454,2023-07-18,Tablet,Electronics,South,180.2,2,20.48,0.15,PayPal
+ORD-1084,CUST-234,2023-07-21,Smartwatch,Electronics,South,565.25,1,92.11,0.05,Debit Card
+ORD-1085,CUST-441,2023-06-15,Sweater,Clothing,West,67.15,1,16.62,0.15,UPI
+ORD-1086,CUST-226,2023-09-14,T-Shirt,Clothing,Central,414.0,5,72.5,0.1,Debit Card
+ORD-1087,CUST-123,2023-02-11,Sofa,Home & Furniture,North,809.4,4,232.79,0.05,Credit Card
+ORD-1088,CUST-106,2023-08-28,Tablet,Electronics,West,540.0,2,101.44,0.1,PayPal
+ORD-1089,CUST-390,2023-09-10,Tablet,Electronics,Central,1872.0,5,344.19,0.1,Debit Card
+ORD-1090,CUST-383,2023-11-14,Smartwatch,Electronics,West,2587.8,3,513.58,0.05,UPI
+ORD-1091,CUST-167,2023-06-06,Shampoo,Beauty,West,15.3,1,1.4,0.15,UPI
+ORD-1092,CUST-299,2023-05-01,Perfume,Beauty,Central,295,5,59.25,0,Credit Card
+ORD-1093,CUST-228,2023-03-06,Office Chair,Home & Furniture,South,672.3,3,38.01,0.1,UPI
+ORD-1094,CUST-274,2023-08-07,Jeans,Clothing,North,275.4,3,76.56,0.15,Cash
+ORD-1095,CUST-222,2023-09-20,Smartphone,Electronics,Central,880.6,1,60.2,0.15,Debit Card
+ORD-1096,CUST-151,2023-06-16,Jeans,Clothing,Central,468.0,5,47.22,0.2,Debit Card
+ORD-1097,CUST-147,2023-07-03,Sofa,Home & Furniture,North,1653.0,5,140.89,0.05,Debit Card
+ORD-1098,CUST-360,2023-04-06,Laptop,Electronics,West,961.2,1,206.85,0.1,Cash
+ORD-1099,CUST-234,2023-08-24,Shampoo,Beauty,Central,68.4,4,11.22,0.05,UPI
+ORD-1100,CUST-442,2023-02-22,Laptop,Electronics,West,184.45,1,39.73,0.15,Debit Card
+ORD-1101,CUST-335,2023-10-14,Sofa,Home & Furniture,East,1190.4,4,253.07,0.2,UPI
+ORD-1102,CUST-281,2023-12-03,Lipstick,Beauty,South,132,2,34.25,0,PayPal
+ORD-1103,CUST-447,2023-12-11,Sneakers,Clothing,North,308.75,5,28.39,0.05,UPI
+ORD-1104,CUST-262,2023-03-08,Sneakers,Clothing,Central,123.5,2,28.93,0.05,Credit Card
+ORD-1105,CUST-325,2023-06-16,Face Cream,Beauty,East,136.8,3,8.17,0.2,UPI
+ORD-1106,CUST-440,2023-11-09,Office Chair,Home & Furniture,West,1140.0,3,104.0,0.05,PayPal
+ORD-1107,CUST-208,2023-07-22,Shampoo,Beauty,East,210.9,3,58.48,0.05,Debit Card
+ORD-1108,CUST-192,2023-07-21,Laptop,Electronics,Central,6369.75,5,1134.55,0.05,UPI
+ORD-1109,CUST-146,2023-02-03,Smartphone,Electronics,East,3113.55,3,914.8,0.15,Debit Card
+ORD-1110,CUST-122,2023-03-11,Lipstick,Beauty,East,284.4,4,78.55,0.1,Credit Card
+ORD-1111,CUST-182,2023-12-05,Smartphone,Electronics,West,165.75,1,29.27,0.15,Credit Card
+ORD-1112,CUST-235,2023-04-03,Jacket,Clothing,West,540,4,36.23,0,Debit Card
+ORD-1113,CUST-270,2023-01-27,Face Cream,Beauty,West,114,3,24.25,0,PayPal
+ORD-1114,CUST-227,2023-05-16,Perfume,Beauty,South,109.65,3,21.1,0.15,PayPal
+ORD-1115,CUST-404,2023-10-03,Lamp,Home & Furniture,Central,353.6,1,58.9,0.2,Cash
+ORD-1116,CUST-247,2023-09-22,Jeans,Clothing,South,209.1,3,57.39,0.15,UPI
+ORD-1117,CUST-189,2023-07-07,Perfume,Beauty,Central,198.4,4,48.86,0.2,Debit Card
+ORD-1118,CUST-444,2023-09-21,Smartwatch,Electronics,East,4380,5,1215.24,0,Credit Card
+ORD-1119,CUST-201,2023-09-25,Jeans,Clothing,South,560,4,62.68,0,UPI
+ORD-1120,CUST-228,2023-03-12,Jacket,Clothing,South,324.0,5,31.85,0.1,Credit Card
+ORD-1121,CUST-121,2023-05-07,Bookshelf,Home & Furniture,East,425.6,2,81.32,0.05,UPI
+ORD-1122,CUST-320,2023-06-09,Lamp,Home & Furniture,Central,72.25,1,4.47,0.15,Credit Card
+ORD-1123,CUST-361,2023-01-21,Shampoo,Beauty,Central,229.5,5,16.65,0.15,Credit Card
+ORD-1124,CUST-176,2023-01-11,Jacket,Clothing,West,91.8,4,24.52,0.15,Debit Card
+ORD-1125,CUST-161,2023-05-10,Lipstick,Beauty,West,328,4,94.1,0,Cash
+ORD-1126,CUST-244,2023-03-31,Laptop,Electronics,North,1440,2,341.08,0,UPI
+ORD-1127,CUST-448,2023-12-10,Headphones,Electronics,West,345.6,1,70.17,0.2,UPI
+ORD-1128,CUST-357,2023-02-20,Face Cream,Beauty,Central,224.2,4,49.12,0.05,UPI
+ORD-1129,CUST-159,2023-08-11,T-Shirt,Clothing,North,177.6,3,16.22,0.2,UPI
+ORD-1130,CUST-390,2023-12-15,Laptop,Electronics,East,918.0,1,256.36,0.15,UPI
+ORD-1131,CUST-249,2023-04-30,Jacket,Clothing,East,536,4,47.57,0,PayPal
+ORD-1132,CUST-437,2023-05-14,Laptop,Electronics,North,2220,5,577.78,0,PayPal
+ORD-1133,CUST-148,2023-01-19,Lamp,Home & Furniture,East,1130.5,5,166.49,0.15,Cash
+ORD-1134,CUST-274,2023-05-06,Shampoo,Beauty,West,108.3,3,22.4,0.05,Debit Card
+ORD-1135,CUST-150,2023-02-06,Face Cream,Beauty,Central,38,2,5.5,0,Cash
+ORD-1136,CUST-399,2023-08-20,Desk,Home & Furniture,North,392.0,5,111.94,0.2,Cash
+ORD-1137,CUST-377,2023-04-22,Jeans,Clothing,Central,53.55,3,14.52,0.15,Debit Card
+ORD-1138,CUST-162,2023-11-02,Sneakers,Clothing,West,375.3,3,41.39,0.1,UPI
+ORD-1139,CUST-288,2023-06-10,Lipstick,Beauty,South,83.6,4,11.12,0.05,Debit Card
+ORD-1140,CUST-392,2023-03-30,Foundation,Beauty,North,300,4,49.01,0,Debit Card
+ORD-1141,CUST-114,2023-06-09,Headphones,Electronics,North,2280.0,3,444.09,0.05,Debit Card
+ORD-1142,CUST-373,2023-01-25,Bookshelf,Home & Furniture,Central,1165,5,260.83,0,PayPal
+ORD-1143,CUST-124,2023-05-24,Sweater,Clothing,Central,108.0,1,10.44,0.1,PayPal
+ORD-1144,CUST-187,2023-02-27,Smartwatch,Electronics,Central,1098.0,1,246.47,0.1,Cash
+ORD-1145,CUST-340,2023-06-11,Lipstick,Beauty,South,147.25,5,13.51,0.05,UPI
+ORD-1146,CUST-193,2023-02-02,Laptop,Electronics,North,2688.5,2,496.26,0.05,Cash
+ORD-1147,CUST-375,2023-01-08,Sneakers,Clothing,Central,166.25,5,46.31,0.05,UPI
+ORD-1148,CUST-183,2023-12-03,Desk,Home & Furniture,South,1615.0,4,462.49,0.15,Credit Card
+ORD-1149,CUST-448,2023-07-19,Sneakers,Clothing,South,127.3,2,35.45,0.05,Credit Card
+ORD-1150,CUST-327,2023-06-21,Tablet,Electronics,West,2404.8,2,375.53,0.1,Cash
+ORD-1151,CUST-113,2023-11-28,Jacket,Clothing,South,102.0,5,9.47,0.15,Credit Card
+ORD-1152,CUST-402,2023-06-21,Smartphone,Electronics,South,1008,2,121.52,0,UPI
+ORD-1153,CUST-490,2023-04-07,Sweater,Clothing,West,421.8,3,26.02,0.05,UPI
+ORD-1154,CUST-213,2023-11-07,Bookshelf,Home & Furniture,South,885.4,2,199.77,0.05,Debit Card
+ORD-1155,CUST-396,2023-11-26,Sofa,Home & Furniture,West,397.8,4,83.58,0.15,Cash
+ORD-1156,CUST-324,2023-09-09,Desk,Home & Furniture,North,1717.2,4,201.45,0.1,UPI
+ORD-1157,CUST-422,2023-09-10,Sofa,Home & Furniture,Central,1508,4,396.08,0,UPI
+ORD-1158,CUST-317,2023-01-28,Office Chair,Home & Furniture,North,452.2,4,103.49,0.05,Debit Card
+ORD-1159,CUST-362,2023-10-14,Perfume,Beauty,Central,356.25,5,67.77,0.05,Credit Card
+ORD-1160,CUST-152,2023-08-27,Bookshelf,Home & Furniture,East,562.5,5,51.23,0.1,PayPal
+ORD-1161,CUST-450,2023-10-31,Perfume,Beauty,East,17.1,1,5.02,0.05,Debit Card
+ORD-1162,CUST-337,2023-08-20,Bookshelf,Home & Furniture,Central,980.4,4,272.22,0.05,UPI
+ORD-1163,CUST-412,2023-11-14,Headphones,Electronics,South,1167,1,117.41,0,Credit Card
+ORD-1164,CUST-432,2023-09-15,Face Cream,Beauty,East,76.5,2,15.25,0.15,Debit Card
+ORD-1165,CUST-222,2023-01-13,Jacket,Clothing,Central,384.75,5,73.97,0.05,Debit Card
+ORD-1166,CUST-129,2023-02-20,Bookshelf,Home & Furniture,Central,357,3,66.57,0,Debit Card
+ORD-1167,CUST-425,2023-05-10,Lamp,Home & Furniture,West,375.3,3,34.02,0.1,PayPal
+ORD-1168,CUST-130,2023-01-01,Lamp,Home & Furniture,East,297.5,2,82.53,0.15,Credit Card
+ORD-1169,CUST-220,2023-09-27,Lipstick,Beauty,West,102.6,2,23.77,0.1,PayPal
+ORD-1170,CUST-256,2023-10-30,Office Chair,Home & Furniture,Central,178.6,2,47.11,0.05,UPI
+ORD-1171,CUST-486,2023-06-17,Lipstick,Beauty,West,224.0,5,43.07,0.2,Debit Card
+ORD-1172,CUST-462,2023-10-15,Desk,Home & Furniture,North,712.3,2,209.97,0.15,PayPal
+ORD-1173,CUST-393,2023-05-10,Sweater,Clothing,West,291.2,4,79.98,0.2,Credit Card
+ORD-1174,CUST-135,2023-10-29,Foundation,Beauty,Central,135.0,3,14.1,0.1,Credit Card
+ORD-1175,CUST-347,2023-10-07,Foundation,Beauty,Central,76.8,1,18.03,0.2,Debit Card
+ORD-1176,CUST-234,2023-06-04,Sofa,Home & Furniture,East,916,2,197.68,0,PayPal
+ORD-1177,CUST-248,2023-09-29,T-Shirt,Clothing,North,424.0,5,21.68,0.2,PayPal
+ORD-1178,CUST-132,2023-08-23,Jacket,Clothing,South,327.75,3,35.32,0.05,PayPal
+ORD-1179,CUST-391,2023-01-26,Tablet,Electronics,East,1092.25,1,259.99,0.15,Cash
+ORD-1180,CUST-170,2023-09-02,Jeans,Clothing,South,216.0,5,53.04,0.2,PayPal
+ORD-1181,CUST-466,2023-12-29,Face Cream,Beauty,South,37.8,2,5.76,0.1,Credit Card
+ORD-1182,CUST-304,2023-03-07,Tablet,Electronics,North,525.6,4,130.38,0.1,Cash
+ORD-1183,CUST-399,2023-06-01,Sweater,Clothing,Central,75.65,1,15.25,0.15,Credit Card
+ORD-1184,CUST-198,2023-04-01,Perfume,Beauty,East,46.55,1,10.71,0.05,Debit Card
+ORD-1185,CUST-270,2023-06-16,T-Shirt,Clothing,South,144.0,2,9.33,0.1,UPI
+ORD-1186,CUST-335,2023-01-09,Lamp,Home & Furniture,Central,1510.4,4,219.15,0.2,PayPal
+ORD-1187,CUST-138,2023-04-15,Lipstick,Beauty,West,255,3,52.42,0,Cash
+ORD-1188,CUST-199,2023-03-28,Jeans,Clothing,North,23.2,1,5.5,0.2,Cash
+ORD-1189,CUST-287,2023-11-12,Sofa,Home & Furniture,North,1268.25,3,136.37,0.05,Debit Card
+ORD-1190,CUST-356,2023-11-20,Tablet,Electronics,East,477.7,2,71.79,0.15,Cash
+ORD-1191,CUST-275,2023-02-27,Office Chair,Home & Furniture,Central,654,3,166.31,0,Credit Card
+ORD-1192,CUST-272,2023-10-20,Office Chair,Home & Furniture,North,1395.0,5,210.4,0.1,Debit Card
+ORD-1193,CUST-343,2023-05-06,Face Cream,Beauty,South,37.6,1,5.48,0.2,Debit Card
+ORD-1194,CUST-180,2023-11-11,Desk,Home & Furniture,South,630,2,114.26,0,Credit Card
+ORD-1195,CUST-133,2023-11-14,Jacket,Clothing,North,112.8,1,13.6,0.2,Credit Card
+ORD-1196,CUST-122,2023-01-07,Smartphone,Electronics,South,508.5,5,112.63,0.1,Debit Card
+ORD-1197,CUST-188,2023-12-27,Lamp,Home & Furniture,South,1350,3,398.55,0,PayPal
+ORD-1198,CUST-181,2023-08-28,Bookshelf,Home & Furniture,East,539.6,2,49.23,0.05,PayPal
+ORD-1199,CUST-173,2023-04-05,Perfume,Beauty,East,59.4,2,14.1,0.1,PayPal
+ORD-1200,CUST-423,2023-12-03,Laptop,Electronics,Central,212.0,1,31.95,0.2,UPI
+ORD-1201,CUST-135,2023-08-03,Foundation,Beauty,West,81.6,3,4.79,0.2,Debit Card
+ORD-1202,CUST-124,2023-05-19,Smartwatch,Electronics,North,1130.4,3,314.72,0.2,Credit Card
+ORD-1203,CUST-268,2023-11-03,Sofa,Home & Furniture,West,51.3,1,3.39,0.1,UPI
+ORD-1204,CUST-330,2023-10-27,Lamp,Home & Furniture,Central,834.3,3,229.17,0.1,PayPal
+ORD-1205,CUST-331,2023-05-26,Sneakers,Clothing,South,391.0,5,111.34,0.15,UPI
+ORD-1206,CUST-281,2023-05-18,Bookshelf,Home & Furniture,East,365,5,36.55,0,Debit Card
+ORD-1207,CUST-200,2023-01-05,Desk,Home & Furniture,North,570,2,103.91,0,Debit Card
+ORD-1208,CUST-428,2023-07-27,Jeans,Clothing,South,146.2,2,19.61,0.15,UPI
+ORD-1209,CUST-453,2023-02-04,Lamp,Home & Furniture,West,1477.25,5,301.48,0.05,Credit Card
+ORD-1210,CUST-318,2023-03-09,Smartphone,Electronics,Central,1193.6,2,175.52,0.2,Debit Card
+ORD-1211,CUST-304,2023-02-13,Tablet,Electronics,East,1051.45,1,84.52,0.15,UPI
+ORD-1212,CUST-112,2023-04-29,Tablet,Electronics,North,2375,5,325.48,0,PayPal
+ORD-1213,CUST-123,2023-12-27,Tablet,Electronics,Central,361.0,2,40.64,0.05,Cash
+ORD-1214,CUST-321,2023-02-06,Perfume,Beauty,Central,114,3,6.27,0,UPI
+ORD-1215,CUST-318,2023-10-21,T-Shirt,Clothing,South,157.5,5,46.17,0.1,Cash
+ORD-1216,CUST-176,2023-06-30,Shampoo,Beauty,North,139.5,5,35.34,0.1,UPI
+ORD-1217,CUST-299,2023-05-12,Perfume,Beauty,North,53.2,1,2.85,0.05,UPI
+ORD-1218,CUST-373,2023-03-03,Laptop,Electronics,East,1561.6,2,275.95,0.2,UPI
+ORD-1219,CUST-174,2023-08-30,Foundation,Beauty,East,282.15,3,21.21,0.05,Cash
+ORD-1220,CUST-118,2023-10-18,Jacket,Clothing,South,133.95,1,37.99,0.05,Debit Card
+ORD-1221,CUST-224,2023-09-23,Smartphone,Electronics,North,3952.8,3,396.45,0.1,UPI
+ORD-1222,CUST-314,2023-04-17,Smartphone,Electronics,Central,5484.0,5,439.15,0.2,Debit Card
+ORD-1223,CUST-347,2023-02-26,Lamp,Home & Furniture,Central,94.35,1,14.09,0.15,PayPal
+ORD-1224,CUST-265,2023-11-22,Foundation,Beauty,West,180,5,40.97,0,Debit Card
+ORD-1225,CUST-454,2023-09-24,Perfume,Beauty,West,144,2,43.06,0,UPI
+ORD-1226,CUST-295,2023-05-15,Lipstick,Beauty,East,81.6,4,8.19,0.15,Debit Card
+ORD-1227,CUST-468,2023-03-30,Office Chair,Home & Furniture,South,547.2,2,81.34,0.1,Debit Card
+ORD-1228,CUST-403,2023-09-07,Perfume,Beauty,North,348,4,67.96,0,UPI
+ORD-1229,CUST-183,2023-05-08,Perfume,Beauty,East,54,3,14.62,0,Cash
+ORD-1230,CUST-282,2023-09-10,Bookshelf,Home & Furniture,Central,299.7,1,86.13,0.1,PayPal
+ORD-1231,CUST-413,2023-04-13,Lamp,Home & Furniture,North,267.2,1,49.82,0.2,Cash
+ORD-1232,CUST-130,2023-08-30,Headphones,Electronics,Central,1107.7,1,323.65,0.05,Cash
+ORD-1233,CUST-364,2023-01-07,T-Shirt,Clothing,East,189,3,33.85,0,UPI
+ORD-1234,CUST-403,2023-12-10,Lipstick,Beauty,South,291,3,58.9,0,Cash
+ORD-1235,CUST-326,2023-05-18,Jacket,Clothing,Central,188,4,53.26,0,Cash
+ORD-1236,CUST-375,2023-03-24,Shampoo,Beauty,North,28.05,1,7.52,0.15,Cash
+ORD-1237,CUST-262,2023-09-12,Smartphone,Electronics,North,971.55,3,286.06,0.15,Cash
+ORD-1238,CUST-363,2023-10-11,Sofa,Home & Furniture,West,1195,5,173.24,0,Credit Card
+ORD-1239,CUST-157,2023-11-13,T-Shirt,Clothing,South,333.6,3,92.7,0.2,Credit Card
+ORD-1240,CUST-248,2023-02-14,Sofa,Home & Furniture,East,354.4,1,83.6,0.2,Debit Card
+ORD-1241,CUST-125,2023-05-28,Jeans,Clothing,East,139.5,5,17.06,0.1,UPI
+ORD-1242,CUST-102,2023-02-14,Sweater,Clothing,Central,97.2,3,19.62,0.1,Cash
+ORD-1243,CUST-158,2023-06-01,Headphones,Electronics,North,393.6,3,78.16,0.2,UPI
+ORD-1244,CUST-107,2023-05-06,Office Chair,Home & Furniture,Central,935.75,5,161.51,0.05,Debit Card
+ORD-1245,CUST-252,2023-12-08,T-Shirt,Clothing,North,245.7,3,49.16,0.1,Cash
+ORD-1246,CUST-377,2023-01-08,Office Chair,Home & Furniture,Central,392.0,2,67.91,0.2,PayPal
+ORD-1247,CUST-380,2023-04-21,Sweater,Clothing,East,428.4,4,104.19,0.15,PayPal
+ORD-1248,CUST-134,2023-06-02,Shampoo,Beauty,South,90.0,2,15.24,0.1,Debit Card
+ORD-1249,CUST-239,2023-07-16,Foundation,Beauty,South,272.0,5,15.63,0.2,Credit Card
+ORD-1250,CUST-242,2023-01-25,Smartwatch,Electronics,Central,6475.5,5,1687.75,0.1,Credit Card
+ORD-1251,CUST-369,2023-01-23,Face Cream,Beauty,Central,108.3,2,24.18,0.05,Cash
+ORD-1252,CUST-364,2023-01-31,T-Shirt,Clothing,Central,126.0,4,31.49,0.1,PayPal
+ORD-1253,CUST-277,2023-12-30,Laptop,Electronics,West,2944.05,3,358.67,0.05,UPI
+ORD-1254,CUST-385,2023-01-01,Sofa,Home & Furniture,East,1455.2,4,285.07,0.15,Debit Card
+ORD-1255,CUST-123,2023-09-30,Jeans,Clothing,East,131.1,1,30.15,0.05,UPI
+ORD-1256,CUST-163,2023-02-24,Jeans,Clothing,West,321.3,3,60.19,0.15,UPI
+ORD-1257,CUST-295,2023-08-14,Headphones,Electronics,South,1190.85,1,143.13,0.15,Debit Card
+ORD-1258,CUST-467,2023-04-01,Smartphone,Electronics,East,1108.8,1,325.93,0.1,Credit Card
+ORD-1259,CUST-446,2023-04-19,Shampoo,Beauty,East,247.95,3,47.49,0.05,Credit Card
+ORD-1260,CUST-139,2023-06-28,Bookshelf,Home & Furniture,Central,602,2,73.02,0,UPI
+ORD-1261,CUST-251,2023-01-23,Face Cream,Beauty,West,144.0,2,21.51,0.2,Debit Card
+ORD-1262,CUST-362,2023-06-05,Jeans,Clothing,North,63.9,1,17.87,0.1,UPI
+ORD-1263,CUST-386,2023-12-18,Bookshelf,Home & Furniture,Central,1339.5,3,192.98,0.05,Debit Card
+ORD-1264,CUST-461,2023-11-22,Desk,Home & Furniture,West,1864.0,5,475.89,0.2,Cash
+ORD-1265,CUST-432,2023-03-05,Office Chair,Home & Furniture,Central,1632.0,5,192.19,0.2,PayPal
+ORD-1266,CUST-430,2023-04-18,Perfume,Beauty,East,133.0,4,10.48,0.05,Debit Card
+ORD-1267,CUST-368,2023-02-10,Perfume,Beauty,Central,79.2,4,21.74,0.1,Credit Card
+ORD-1268,CUST-451,2023-04-23,Smartwatch,Electronics,West,1041.2,1,67.15,0.05,PayPal
+ORD-1269,CUST-393,2023-09-01,Shampoo,Beauty,South,242.25,3,16.08,0.05,PayPal
+ORD-1270,CUST-333,2023-11-09,Shampoo,Beauty,North,72,1,6.43,0,Credit Card
+ORD-1271,CUST-497,2023-11-07,Office Chair,Home & Furniture,East,459.0,4,31.23,0.15,UPI
+ORD-1272,CUST-371,2023-06-07,Laptop,Electronics,Central,577.6,2,72.02,0.2,PayPal
+ORD-1273,CUST-149,2023-08-07,Sofa,Home & Furniture,East,332,4,42.94,0,Cash
+ORD-1274,CUST-466,2023-03-10,Office Chair,Home & Furniture,North,1251.2,4,228.24,0.2,UPI
+ORD-1275,CUST-138,2023-06-14,Headphones,Electronics,North,1216.0,2,186.16,0.2,Debit Card
+ORD-1276,CUST-169,2023-05-19,Jacket,Clothing,North,28.05,1,5.4,0.15,PayPal
+ORD-1277,CUST-466,2023-09-11,Sneakers,Clothing,South,214.2,2,60.11,0.1,PayPal
+ORD-1278,CUST-218,2023-06-04,Jeans,Clothing,East,340.0,4,50.83,0.15,UPI
+ORD-1279,CUST-420,2023-04-21,Sofa,Home & Furniture,East,723.2,2,101.74,0.2,PayPal
+ORD-1280,CUST-356,2023-03-11,Sweater,Clothing,Central,232.05,3,16.84,0.15,PayPal
+ORD-1281,CUST-265,2023-11-15,Lamp,Home & Furniture,East,799.2,2,111.65,0.1,Credit Card
+ORD-1282,CUST-233,2023-08-13,Laptop,Electronics,West,2509.2,3,662.04,0.15,Credit Card
+ORD-1283,CUST-117,2023-08-11,Smartwatch,Electronics,East,1180,2,163.53,0,Debit Card
+ORD-1284,CUST-298,2023-11-10,Lipstick,Beauty,Central,22,1,2.89,0,UPI
+ORD-1285,CUST-439,2023-08-26,Jacket,Clothing,South,139.65,1,18.59,0.05,Cash
+ORD-1286,CUST-221,2023-10-19,Shampoo,Beauty,North,485,5,72.21,0,PayPal
+ORD-1287,CUST-216,2023-11-26,Smartphone,Electronics,East,2044.25,5,449.85,0.15,Debit Card
+ORD-1288,CUST-250,2023-06-12,Foundation,Beauty,South,24.0,2,7.06,0.2,Cash
+ORD-1289,CUST-308,2023-07-02,Foundation,Beauty,North,261,3,29.76,0,Debit Card
+ORD-1290,CUST-231,2023-04-30,Tablet,Electronics,West,274,2,76.23,0,PayPal
+ORD-1291,CUST-403,2023-03-17,Lamp,Home & Furniture,West,1195.95,3,86.38,0.15,Credit Card
+ORD-1292,CUST-469,2023-07-18,Laptop,Electronics,West,3776.25,3,468.73,0.05,Debit Card
+ORD-1293,CUST-128,2023-04-30,Jeans,Clothing,Central,123,3,27.42,0,Cash
+ORD-1294,CUST-265,2023-10-21,Face Cream,Beauty,East,48.8,1,5.2,0.2,Credit Card
+ORD-1295,CUST-256,2023-04-28,Lipstick,Beauty,South,47.5,1,11.94,0.05,Cash
+ORD-1296,CUST-401,2023-03-03,Lipstick,Beauty,West,129.6,2,26.22,0.2,Credit Card
+ORD-1297,CUST-188,2023-10-06,Laptop,Electronics,West,5004,4,853.95,0,Credit Card
+ORD-1298,CUST-396,2023-08-01,Jacket,Clothing,East,79.2,4,4.71,0.1,PayPal
+ORD-1299,CUST-461,2023-08-17,Tablet,Electronics,East,3252.0,5,805.42,0.2,Credit Card
+ORD-1300,CUST-234,2023-05-14,Office Chair,Home & Furniture,Central,329,1,96.17,0,Cash
+ORD-1301,CUST-464,2023-03-15,Shampoo,Beauty,Central,277.4,4,76.24,0.05,Credit Card
+ORD-1302,CUST-123,2023-11-04,Lamp,Home & Furniture,West,1021.25,5,130.87,0.05,Cash
+ORD-1303,CUST-243,2023-03-10,Lipstick,Beauty,Central,102.0,4,8.76,0.15,Credit Card
+ORD-1304,CUST-118,2023-10-22,Desk,Home & Furniture,West,1587.6,4,271.04,0.1,Debit Card
+ORD-1305,CUST-240,2023-12-03,Sweater,Clothing,West,269.8,2,45.5,0.05,PayPal
+ORD-1306,CUST-456,2023-12-18,T-Shirt,Clothing,Central,368.0,4,89.65,0.2,Credit Card
+ORD-1307,CUST-142,2023-08-06,Sweater,Clothing,South,99,1,16.0,0,PayPal
+ORD-1308,CUST-323,2023-02-20,Face Cream,Beauty,South,149.4,2,22.62,0.1,PayPal
+ORD-1309,CUST-270,2023-06-10,Laptop,Electronics,South,2088.1,2,412.81,0.05,Cash
+ORD-1310,CUST-221,2023-01-10,Sweater,Clothing,West,343.2,3,60.49,0.2,Debit Card
+ORD-1311,CUST-135,2023-09-09,Smartphone,Electronics,East,3564,3,877.04,0,Cash
+ORD-1312,CUST-161,2023-02-02,Face Cream,Beauty,South,292,4,18.17,0,Credit Card
+ORD-1313,CUST-206,2023-08-30,Sweater,Clothing,East,242.25,5,40.29,0.05,Credit Card
+ORD-1314,CUST-488,2023-08-30,Jeans,Clothing,North,501.5,5,97.87,0.15,PayPal
+ORD-1315,CUST-318,2023-08-19,Sneakers,Clothing,Central,132.0,3,32.28,0.2,Debit Card
+ORD-1316,CUST-232,2023-08-22,Tablet,Electronics,East,1670.4,2,91.11,0.2,Cash
+ORD-1317,CUST-266,2023-07-27,Tablet,Electronics,East,269.6,1,68.25,0.2,Credit Card
+ORD-1318,CUST-370,2023-05-29,Bookshelf,Home & Furniture,Central,1276.8,4,130.34,0.05,PayPal
+ORD-1319,CUST-205,2023-05-09,Shampoo,Beauty,East,319.2,4,76.04,0.05,Debit Card
+ORD-1320,CUST-205,2023-12-02,Face Cream,Beauty,Central,148.5,5,26.93,0.1,Cash
+ORD-1321,CUST-493,2023-09-12,Sweater,Clothing,West,288.0,3,72.15,0.2,Cash
+ORD-1322,CUST-263,2023-08-29,Smartphone,Electronics,East,1277.1,3,308.74,0.1,Credit Card
+ORD-1323,CUST-390,2023-03-16,Office Chair,Home & Furniture,Central,1573.2,4,208.97,0.05,UPI
+ORD-1324,CUST-139,2023-01-16,Jeans,Clothing,Central,159.3,3,26.32,0.1,Credit Card
+ORD-1325,CUST-385,2023-08-13,Jeans,Clothing,Central,224.1,3,16.51,0.1,PayPal
+ORD-1326,CUST-384,2023-08-31,Sofa,Home & Furniture,South,478,1,81.61,0,Debit Card
+ORD-1327,CUST-147,2023-08-24,Shampoo,Beauty,East,124.2,3,16.38,0.1,Cash
+ORD-1328,CUST-203,2023-11-01,Sneakers,Clothing,Central,165,5,9.57,0,Debit Card
+ORD-1329,CUST-363,2023-03-21,Jacket,Clothing,Central,383.8,4,78.34,0.05,Debit Card
+ORD-1330,CUST-438,2023-03-23,Smartwatch,Electronics,North,2035.2,2,414.05,0.2,Cash
+ORD-1331,CUST-324,2023-09-14,Lipstick,Beauty,North,54,1,10.16,0,UPI
+ORD-1332,CUST-140,2023-11-07,Bookshelf,Home & Furniture,West,1009.8,4,179.3,0.15,PayPal
+ORD-1333,CUST-260,2023-05-21,Perfume,Beauty,West,100.3,2,14.34,0.15,Credit Card
+ORD-1334,CUST-331,2023-01-16,Lipstick,Beauty,East,67.5,3,12.77,0.1,Debit Card
+ORD-1335,CUST-157,2023-07-23,Smartwatch,Electronics,East,1379.4,4,188.79,0.05,PayPal
+ORD-1336,CUST-269,2023-05-08,Tablet,Electronics,South,3814.25,5,1079.2,0.05,UPI
+ORD-1337,CUST-171,2023-12-27,Laptop,Electronics,North,2545.2,2,285.54,0.1,Cash
+ORD-1338,CUST-345,2023-09-13,Sweater,Clothing,East,276.0,3,42.77,0.2,Cash
+ORD-1339,CUST-459,2023-03-03,Smartwatch,Electronics,Central,6426.0,5,1048.45,0.1,PayPal
+ORD-1340,CUST-409,2023-01-12,Lipstick,Beauty,South,183,3,31.61,0,Debit Card
+ORD-1341,CUST-483,2023-06-19,Sofa,Home & Furniture,East,478.8,4,30.63,0.05,UPI
+ORD-1342,CUST-366,2023-12-01,Foundation,Beauty,South,386.75,5,76.9,0.15,Cash
+ORD-1343,CUST-307,2023-10-15,Face Cream,Beauty,South,68,4,15.98,0,Credit Card
+ORD-1344,CUST-224,2023-05-01,Foundation,Beauty,North,342.0,4,52.71,0.1,Cash
+ORD-1345,CUST-387,2023-01-15,Face Cream,Beauty,North,240.0,3,37.2,0.2,Cash
+ORD-1346,CUST-116,2023-09-11,Lamp,Home & Furniture,South,1263.6,3,205.81,0.1,Debit Card
+ORD-1347,CUST-276,2023-05-18,Foundation,Beauty,South,18.9,1,4.8,0.1,UPI
+ORD-1348,CUST-253,2023-05-15,Jacket,Clothing,North,69.35,1,8.22,0.05,Debit Card
+ORD-1349,CUST-301,2023-05-31,Jacket,Clothing,North,85.0,4,20.98,0.15,Credit Card
+ORD-1350,CUST-119,2023-02-07,Foundation,Beauty,North,114,3,24.06,0,Debit Card
+ORD-1351,CUST-445,2023-01-30,Lamp,Home & Furniture,North,1276,4,379.96,0,UPI
+ORD-1352,CUST-399,2023-09-29,Perfume,Beauty,South,297.5,5,31.44,0.15,Credit Card
+ORD-1353,CUST-119,2023-04-05,Jacket,Clothing,North,276,3,50.3,0,PayPal
+ORD-1354,CUST-201,2023-07-15,Desk,Home & Furniture,South,503.2,4,113.6,0.15,Credit Card
+ORD-1355,CUST-478,2023-11-12,Perfume,Beauty,East,304.0,4,15.21,0.2,Cash
+ORD-1356,CUST-404,2023-07-31,Bookshelf,Home & Furniture,North,302.4,2,57.24,0.1,PayPal
+ORD-1357,CUST-412,2023-04-21,Lipstick,Beauty,East,120.6,2,16.62,0.1,Debit Card
+ORD-1358,CUST-305,2023-01-28,Shampoo,Beauty,West,408.5,5,71.29,0.05,PayPal
+ORD-1359,CUST-341,2023-01-01,Laptop,Electronics,West,361.0,2,74.88,0.05,PayPal
+ORD-1360,CUST-200,2023-09-15,Tablet,Electronics,North,3614.75,5,443.52,0.05,Credit Card
+ORD-1361,CUST-448,2023-11-09,Sweater,Clothing,Central,201.45,3,42.92,0.15,UPI
+ORD-1362,CUST-111,2023-03-18,Lipstick,Beauty,North,185.6,4,42.05,0.2,Cash
+ORD-1363,CUST-292,2023-09-16,Sweater,Clothing,North,384.0,4,39.49,0.2,Debit Card
+ORD-1364,CUST-450,2023-07-31,Jacket,Clothing,West,552,4,91.43,0,Cash
+ORD-1365,CUST-197,2023-08-29,T-Shirt,Clothing,North,437.0,4,113.1,0.05,PayPal
+ORD-1366,CUST-212,2023-12-23,Headphones,Electronics,North,279,1,72.5,0,Cash
+ORD-1367,CUST-415,2023-09-02,Foundation,Beauty,North,187.0,5,28.78,0.15,UPI
+ORD-1368,CUST-216,2023-02-15,Perfume,Beauty,South,232.05,3,58.45,0.15,UPI
+ORD-1369,CUST-209,2023-11-25,Sofa,Home & Furniture,West,650.25,3,86.01,0.15,UPI
+ORD-1370,CUST-451,2023-07-13,Headphones,Electronics,East,297,1,37.07,0,Debit Card
+ORD-1371,CUST-111,2023-07-16,Office Chair,Home & Furniture,South,248,4,65.37,0,UPI
+ORD-1372,CUST-190,2023-05-03,Foundation,Beauty,Central,292,4,23.77,0,Cash
+ORD-1373,CUST-147,2023-07-14,Face Cream,Beauty,East,183.6,4,49.93,0.15,UPI
+ORD-1374,CUST-417,2023-03-14,Headphones,Electronics,West,1747.6,4,362.25,0.15,PayPal
+ORD-1375,CUST-276,2023-09-19,Jeans,Clothing,West,98,2,16.6,0,PayPal
+ORD-1376,CUST-282,2023-07-24,Jacket,Clothing,Central,64.8,3,12.68,0.2,UPI
+ORD-1377,CUST-382,2023-06-16,Bookshelf,Home & Furniture,North,1118.4,3,319.35,0.2,Cash
+ORD-1378,CUST-316,2023-01-04,Smartwatch,Electronics,Central,2245.8,3,581.78,0.05,PayPal
+ORD-1379,CUST-368,2023-02-21,Face Cream,Beauty,South,148.2,4,22.11,0.05,Cash
+ORD-1380,CUST-416,2023-02-27,Shampoo,Beauty,East,62.7,2,5.78,0.05,UPI
+ORD-1381,CUST-160,2023-07-04,Smartphone,Electronics,Central,1742.3,2,447.97,0.05,Credit Card
+ORD-1382,CUST-217,2023-07-22,Perfume,Beauty,West,29.7,1,7.53,0.1,Debit Card
+ORD-1383,CUST-112,2023-02-07,Perfume,Beauty,East,134.4,3,33.12,0.2,Cash
+ORD-1384,CUST-278,2023-01-01,Smartphone,Electronics,Central,2666.4,3,795.99,0.2,Debit Card
+ORD-1385,CUST-233,2023-04-04,Sofa,Home & Furniture,North,630,2,37.15,0,Cash
+ORD-1386,CUST-182,2023-06-13,Office Chair,Home & Furniture,West,1398,3,321.16,0,Cash
+ORD-1387,CUST-214,2023-02-20,Office Chair,Home & Furniture,Central,774.4,2,102.21,0.2,Credit Card
+ORD-1388,CUST-168,2023-01-11,Foundation,Beauty,South,153.9,3,8.0,0.05,Debit Card
+ORD-1389,CUST-137,2023-01-17,Lipstick,Beauty,South,114,2,10.23,0,Debit Card
+ORD-1390,CUST-229,2023-04-24,Smartphone,Electronics,East,1843.2,2,267.73,0.2,Debit Card
+ORD-1391,CUST-418,2023-05-01,Headphones,Electronics,North,1844,4,273.88,0,UPI
+ORD-1392,CUST-123,2023-08-03,Tablet,Electronics,South,928.2,4,99.28,0.15,UPI
+ORD-1393,CUST-153,2023-01-09,Tablet,Electronics,West,1313.85,3,98.21,0.05,Debit Card
+ORD-1394,CUST-154,2023-10-01,T-Shirt,Clothing,East,552,4,164.18,0,UPI
+ORD-1395,CUST-248,2023-06-08,Foundation,Beauty,West,47.5,1,4.53,0.05,Cash
+ORD-1396,CUST-294,2023-07-10,Laptop,Electronics,West,4661.4,4,975.42,0.15,Cash
+ORD-1397,CUST-339,2023-11-23,Foundation,Beauty,Central,62.9,2,4.42,0.15,Credit Card
+ORD-1398,CUST-416,2023-12-10,Office Chair,Home & Furniture,South,758.4,4,160.91,0.2,Credit Card
+ORD-1399,CUST-487,2023-04-06,Bookshelf,Home & Furniture,East,936.0,4,260.36,0.1,UPI
+ORD-1400,CUST-175,2023-05-07,Tablet,Electronics,East,1179.9,1,265.6,0.1,Debit Card
+ORD-1401,CUST-321,2023-08-29,Sneakers,Clothing,West,121.6,2,27.82,0.05,Cash
+ORD-1402,CUST-396,2023-03-12,Jacket,Clothing,North,81.0,3,4.71,0.1,UPI
+ORD-1403,CUST-277,2023-01-26,Lamp,Home & Furniture,South,115.6,2,22.0,0.15,UPI
+ORD-1404,CUST-419,2023-08-12,Shampoo,Beauty,Central,194.75,5,48.8,0.05,PayPal
+ORD-1405,CUST-187,2023-09-01,Bookshelf,Home & Furniture,West,84.8,2,5.29,0.2,Debit Card
+ORD-1406,CUST-312,2023-06-23,Jeans,Clothing,East,242.25,3,42.37,0.05,PayPal
+ORD-1407,CUST-205,2023-01-03,Desk,Home & Furniture,South,1225.5,5,170.55,0.05,Cash
+ORD-1408,CUST-177,2023-05-02,Jacket,Clothing,North,149.4,2,40.48,0.1,Cash
+ORD-1409,CUST-251,2023-10-08,Sneakers,Clothing,South,316,4,20.24,0,Debit Card
+ORD-1410,CUST-133,2023-04-09,Headphones,Electronics,South,1402.5,5,403.28,0.15,Cash
+ORD-1411,CUST-345,2023-06-07,T-Shirt,Clothing,East,96.9,2,22.56,0.15,UPI
+ORD-1412,CUST-336,2023-09-11,Laptop,Electronics,Central,3312,4,627.82,0,UPI
+ORD-1413,CUST-122,2023-09-21,Lipstick,Beauty,South,106.4,4,22.42,0.05,PayPal
+ORD-1414,CUST-434,2023-11-01,Smartphone,Electronics,West,3424.65,3,446.3,0.15,Cash
+ORD-1415,CUST-352,2023-09-17,Face Cream,Beauty,North,273,3,58.77,0,PayPal
+ORD-1416,CUST-417,2023-11-22,Foundation,Beauty,Central,102.0,3,19.87,0.15,PayPal
+ORD-1417,CUST-225,2023-02-07,Jeans,Clothing,West,340.8,3,29.12,0.2,Credit Card
+ORD-1418,CUST-142,2023-02-23,Smartphone,Electronics,North,4852.6,4,997.38,0.05,UPI
+ORD-1419,CUST-358,2023-09-13,Headphones,Electronics,North,161.5,1,11.97,0.15,UPI
+ORD-1420,CUST-348,2023-05-17,Headphones,Electronics,Central,3274.2,3,662.36,0.15,PayPal
+ORD-1421,CUST-351,2023-10-15,Desk,Home & Furniture,West,147.6,2,8.59,0.1,Cash
+ORD-1422,CUST-424,2023-03-27,Jacket,Clothing,East,80.0,2,11.63,0.2,Credit Card
+ORD-1423,CUST-438,2023-03-10,Sofa,Home & Furniture,North,96.9,1,7.09,0.05,Credit Card
+ORD-1424,CUST-121,2023-06-07,Headphones,Electronics,West,916.2,1,229.01,0.1,PayPal
+ORD-1425,CUST-154,2023-07-11,Smartphone,Electronics,Central,2016.0,3,438.21,0.2,Credit Card
+ORD-1426,CUST-468,2023-09-19,Smartwatch,Electronics,South,340.8,2,100.59,0.2,UPI
+ORD-1427,CUST-429,2023-09-13,Headphones,Electronics,Central,2088.0,5,146.2,0.2,PayPal
+ORD-1428,CUST-395,2023-04-02,Jeans,Clothing,East,327.75,3,27.28,0.05,Debit Card
+ORD-1429,CUST-306,2023-02-06,Smartwatch,Electronics,North,1372.75,5,82.15,0.05,PayPal
+ORD-1430,CUST-190,2023-01-14,Tablet,Electronics,East,2035.8,2,273.92,0.1,Credit Card
+ORD-1431,CUST-316,2023-07-10,T-Shirt,Clothing,South,336.6,3,82.14,0.15,PayPal
+ORD-1432,CUST-344,2023-06-27,Face Cream,Beauty,Central,91.2,2,14.08,0.2,Credit Card
+ORD-1433,CUST-210,2023-11-29,Lipstick,Beauty,South,210.8,4,47.66,0.15,PayPal
+ORD-1434,CUST-347,2023-02-03,Sweater,Clothing,Central,408,3,110.51,0,PayPal
+ORD-1435,CUST-344,2023-05-12,Lipstick,Beauty,West,45.05,1,11.92,0.15,Cash
+ORD-1436,CUST-177,2023-03-22,Sofa,Home & Furniture,South,249.9,3,54.93,0.15,Cash
+ORD-1437,CUST-411,2023-03-28,Foundation,Beauty,South,159.3,3,16.17,0.1,Cash
+ORD-1438,CUST-190,2023-02-26,Face Cream,Beauty,Central,162.0,4,29.43,0.1,PayPal
+ORD-1439,CUST-138,2023-03-29,Face Cream,Beauty,North,172,2,33.66,0,Credit Card
+ORD-1440,CUST-386,2023-01-31,Headphones,Electronics,Central,6405,5,1663.35,0,Debit Card
+ORD-1441,CUST-395,2023-07-18,Jacket,Clothing,West,289.0,4,39.76,0.15,UPI
+ORD-1442,CUST-223,2023-12-31,Tablet,Electronics,East,2637.2,4,316.52,0.05,PayPal
+ORD-1443,CUST-429,2023-11-08,Lamp,Home & Furniture,Central,618,3,159.04,0,Credit Card
+ORD-1444,CUST-214,2023-08-22,Lipstick,Beauty,Central,142,2,38.67,0,UPI
+ORD-1445,CUST-318,2023-06-03,Perfume,Beauty,Central,89.3,2,25.44,0.05,Debit Card
+ORD-1446,CUST-310,2023-06-21,Laptop,Electronics,Central,5415.0,4,845.95,0.05,Cash
+ORD-1447,CUST-225,2023-01-12,Lipstick,Beauty,North,40.8,3,11.94,0.2,PayPal
+ORD-1448,CUST-294,2023-06-16,Sofa,Home & Furniture,West,691.2,2,86.48,0.2,Credit Card
+ORD-1449,CUST-338,2023-08-26,Shampoo,Beauty,North,46.75,1,2.77,0.15,Cash
+ORD-1450,CUST-331,2023-04-09,Desk,Home & Furniture,East,512,4,148.23,0,Debit Card
+ORD-1451,CUST-273,2023-03-30,Laptop,Electronics,West,1227.4,1,115.79,0.15,Cash
+ORD-1452,CUST-181,2023-05-20,Perfume,Beauty,Central,108.0,3,9.16,0.2,Cash
+ORD-1453,CUST-364,2023-07-06,Smartphone,Electronics,West,4772.8,4,1177.48,0.05,Cash
+ORD-1454,CUST-367,2023-11-23,Jeans,Clothing,North,198.0,2,35.31,0.1,Cash
+ORD-1455,CUST-424,2023-09-05,Lamp,Home & Furniture,South,448,1,99.73,0,Cash
+ORD-1456,CUST-220,2023-11-04,Foundation,Beauty,Central,59.85,3,15.7,0.05,Cash
+ORD-1457,CUST-413,2023-12-22,Tablet,Electronics,East,5495.75,5,1309.55,0.05,Credit Card
+ORD-1458,CUST-269,2023-10-17,Bookshelf,Home & Furniture,Central,411.4,2,20.63,0.15,Debit Card
+ORD-1459,CUST-445,2023-03-19,Lipstick,Beauty,North,160,4,43.97,0,UPI
+ORD-1460,CUST-448,2023-04-12,T-Shirt,Clothing,Central,345.6,3,78.49,0.1,Credit Card
+ORD-1461,CUST-422,2023-09-13,Shampoo,Beauty,South,255.0,4,17.89,0.15,PayPal
+ORD-1462,CUST-377,2023-10-14,Shampoo,Beauty,West,15.3,1,2.68,0.1,Credit Card
+ORD-1463,CUST-263,2023-07-05,Bookshelf,Home & Furniture,Central,120.8,1,30.27,0.2,Credit Card
+ORD-1464,CUST-225,2023-01-05,Sneakers,Clothing,East,272.0,4,69.27,0.2,UPI
+ORD-1465,CUST-212,2023-11-09,Sneakers,Clothing,South,363,3,25.1,0,Credit Card
+ORD-1466,CUST-487,2023-07-28,Laptop,Electronics,West,444.55,1,105.05,0.15,Debit Card
+ORD-1467,CUST-105,2023-05-26,Perfume,Beauty,Central,240.0,4,71.54,0.2,Debit Card
+ORD-1468,CUST-324,2023-09-12,Lamp,Home & Furniture,Central,580.8,3,81.48,0.2,PayPal
+ORD-1469,CUST-399,2023-06-01,Laptop,Electronics,East,1419.3,1,204.78,0.05,Debit Card
+ORD-1470,CUST-485,2023-07-10,Desk,Home & Furniture,Central,264.6,3,43.6,0.1,Credit Card
+ORD-1471,CUST-211,2023-06-19,Perfume,Beauty,East,84.55,1,4.96,0.05,Debit Card
+ORD-1472,CUST-271,2023-02-13,Shampoo,Beauty,West,64.8,4,13.79,0.1,Credit Card
+ORD-1473,CUST-327,2023-02-25,Sofa,Home & Furniture,South,330.6,3,35.6,0.05,PayPal
+ORD-1474,CUST-382,2023-07-29,Perfume,Beauty,South,235.2,3,17.73,0.2,Credit Card
+ORD-1475,CUST-268,2023-09-08,Perfume,Beauty,North,98.6,2,8.44,0.15,Credit Card
+ORD-1476,CUST-152,2023-11-10,Sneakers,Clothing,Central,84.6,2,5.14,0.1,Debit Card
+ORD-1477,CUST-351,2023-12-12,Tablet,Electronics,West,1633.05,3,352.89,0.05,UPI
+ORD-1478,CUST-256,2023-01-26,Sofa,Home & Furniture,Central,886,2,90.62,0,Debit Card
+ORD-1479,CUST-231,2023-08-10,Tablet,Electronics,South,1165.35,1,140.33,0.15,Debit Card
+ORD-1480,CUST-493,2023-04-21,Perfume,Beauty,South,70.3,1,13.91,0.05,Credit Card
+ORD-1481,CUST-429,2023-08-23,Sweater,Clothing,West,121.55,1,16.55,0.15,Debit Card
+ORD-1482,CUST-471,2023-04-04,Desk,Home & Furniture,Central,237.15,3,63.64,0.15,Credit Card
+ORD-1483,CUST-171,2023-06-22,Sneakers,Clothing,Central,90.25,1,18.77,0.05,Debit Card
+ORD-1484,CUST-178,2023-08-23,Tablet,Electronics,South,772.8,2,171.96,0.2,PayPal
+ORD-1485,CUST-218,2023-12-13,Shampoo,Beauty,East,129.6,3,22.56,0.2,Credit Card
+ORD-1486,CUST-135,2023-05-05,Sweater,Clothing,East,469.2,4,106.41,0.15,Debit Card
+ORD-1487,CUST-197,2023-06-02,Foundation,Beauty,North,36.0,1,1.9,0.1,Debit Card
+ORD-1488,CUST-257,2023-03-26,Bookshelf,Home & Furniture,North,534.6,3,124.88,0.1,UPI
+ORD-1489,CUST-397,2023-09-27,Sneakers,Clothing,West,26,1,5.65,0,Cash
+ORD-1490,CUST-175,2023-05-27,Bookshelf,Home & Furniture,South,276.0,3,73.11,0.2,UPI
+ORD-1491,CUST-195,2023-11-03,Shampoo,Beauty,East,156.75,5,38.52,0.05,Cash
+ORD-1492,CUST-190,2023-11-26,Perfume,Beauty,Central,375.25,5,19.42,0.05,PayPal
+ORD-1493,CUST-106,2023-12-08,Smartphone,Electronics,West,1088.7,2,199.4,0.05,UPI
+ORD-1494,CUST-327,2023-01-06,Jeans,Clothing,West,229.5,2,38.38,0.15,Debit Card
+ORD-1495,CUST-243,2023-06-11,Smartphone,Electronics,West,2536,2,208.72,0,PayPal
+ORD-1496,CUST-327,2023-11-03,Jacket,Clothing,West,87.4,2,14.52,0.05,Credit Card
+ORD-1497,CUST-217,2023-11-14,Sneakers,Clothing,South,60.0,1,6.08,0.2,Debit Card
+ORD-1498,CUST-316,2023-03-17,Shampoo,Beauty,South,331.5,5,23.86,0.15,Credit Card
+ORD-1499,CUST-228,2023-02-12,Jacket,Clothing,West,58,2,16.46,0,Debit Card
+ORD-1500,CUST-405,2023-10-11,Sneakers,Clothing,East,402.3,3,68.71,0.1,Cash
+ORD-1501,CUST-224,2023-01-15,Headphones,Electronics,East,5960,4,943.44,0,Credit Card
+ORD-1502,CUST-283,2023-11-03,Office Chair,Home & Furniture,West,1506.2,4,118.35,0.15,UPI
+ORD-1503,CUST-441,2023-01-18,Foundation,Beauty,North,430,5,80.86,0,UPI
+ORD-1504,CUST-391,2023-03-29,T-Shirt,Clothing,Central,316.0,5,41.03,0.2,UPI
+ORD-1505,CUST-278,2023-07-19,Jacket,Clothing,West,360,5,36.74,0,Debit Card
+ORD-1506,CUST-437,2023-02-15,Office Chair,Home & Furniture,East,396.1,1,66.17,0.15,UPI
+ORD-1507,CUST-226,2023-10-22,Jeans,Clothing,North,34.2,1,9.83,0.05,UPI
+ORD-1508,CUST-345,2023-04-02,Shampoo,Beauty,West,450.0,5,131.61,0.1,Cash
+ORD-1509,CUST-359,2023-04-10,Sneakers,Clothing,South,95.0,4,7.38,0.05,UPI
+ORD-1510,CUST-428,2023-04-30,T-Shirt,Clothing,West,117.3,3,12.6,0.15,UPI
+ORD-1511,CUST-289,2023-09-01,Perfume,Beauty,North,68.85,1,13.15,0.15,Cash
+ORD-1512,CUST-141,2023-09-05,Tablet,Electronics,North,6298.5,5,1706.2,0.05,UPI
+ORD-1513,CUST-213,2023-06-06,Jacket,Clothing,North,226.8,3,43.14,0.1,Cash
+ORD-1514,CUST-387,2023-10-17,T-Shirt,Clothing,Central,182,2,38.88,0,UPI
+ORD-1515,CUST-201,2023-12-14,Shampoo,Beauty,South,142.8,4,41.42,0.15,UPI
+ORD-1516,CUST-379,2023-10-28,Sofa,Home & Furniture,West,1021.5,5,57.73,0.1,Debit Card
+ORD-1517,CUST-339,2023-10-09,Shampoo,Beauty,East,60.8,2,17.04,0.05,Credit Card
+ORD-1518,CUST-439,2023-12-24,Sneakers,Clothing,West,117.8,1,18.92,0.05,PayPal
+ORD-1519,CUST-239,2023-08-24,Laptop,Electronics,North,3176,4,443.28,0,PayPal
+ORD-1520,CUST-314,2023-04-25,T-Shirt,Clothing,East,162.0,2,17.6,0.1,PayPal
+ORD-1521,CUST-493,2023-01-11,Sweater,Clothing,North,401.2,4,71.99,0.15,PayPal
+ORD-1522,CUST-280,2023-03-13,Perfume,Beauty,South,304,4,35.03,0,Debit Card
+ORD-1523,CUST-265,2023-01-13,Smartphone,Electronics,West,1146.4,1,60.11,0.2,UPI
+ORD-1524,CUST-416,2023-10-03,Office Chair,Home & Furniture,South,963.2,4,145.88,0.2,Debit Card
+ORD-1525,CUST-431,2023-11-15,Lamp,Home & Furniture,West,652.65,3,153.82,0.05,Cash
+ORD-1526,CUST-179,2023-11-04,Sofa,Home & Furniture,West,936.0,5,99.73,0.2,UPI
+ORD-1527,CUST-107,2023-07-02,Sofa,Home & Furniture,South,1060.0,5,269.73,0.2,UPI
+ORD-1528,CUST-489,2023-07-12,Shampoo,Beauty,Central,264,4,74.86,0,Cash
+ORD-1529,CUST-332,2023-01-14,Sofa,Home & Furniture,South,151.05,3,43.2,0.05,UPI
+ORD-1530,CUST-278,2023-06-21,Sweater,Clothing,North,92.8,1,9.36,0.2,Credit Card
+ORD-1531,CUST-459,2023-08-14,Desk,Home & Furniture,West,748.0,2,93.04,0.15,UPI
+ORD-1532,CUST-403,2023-12-21,Jeans,Clothing,West,364.8,4,68.82,0.2,Cash
+ORD-1533,CUST-231,2023-02-18,T-Shirt,Clothing,East,257.4,2,43.33,0.1,Debit Card
+ORD-1534,CUST-355,2023-10-11,Tablet,Electronics,South,2588.4,2,444.18,0.1,Credit Card
+ORD-1535,CUST-167,2023-10-20,Tablet,Electronics,East,3351.6,4,350.21,0.05,Debit Card
+ORD-1536,CUST-299,2023-10-06,T-Shirt,Clothing,South,359.1,3,105.16,0.05,UPI
+ORD-1537,CUST-216,2023-05-16,Perfume,Beauty,West,315,5,82.19,0,PayPal
+ORD-1538,CUST-109,2023-10-04,Office Chair,Home & Furniture,Central,332.35,1,39.65,0.15,Cash
+ORD-1539,CUST-106,2023-03-05,Headphones,Electronics,West,5535,5,1427.85,0,Cash
+ORD-1540,CUST-214,2023-03-15,Face Cream,Beauty,East,144.0,4,19.64,0.1,Debit Card
+ORD-1541,CUST-443,2023-09-22,Foundation,Beauty,South,220.4,4,38.28,0.05,Debit Card
+ORD-1542,CUST-274,2023-10-17,Tablet,Electronics,Central,1504.5,5,165.6,0.15,Debit Card
+ORD-1543,CUST-115,2023-03-08,Tablet,Electronics,West,529.15,1,97.99,0.05,Debit Card
+ORD-1544,CUST-188,2023-07-19,Jacket,Clothing,North,184.0,5,49.15,0.2,Cash
+ORD-1545,CUST-264,2023-04-17,Perfume,Beauty,West,46.4,2,4.04,0.2,Debit Card
+ORD-1546,CUST-442,2023-09-05,Smartphone,Electronics,North,427.2,3,103.78,0.2,UPI
+ORD-1547,CUST-118,2023-05-27,Jeans,Clothing,North,296,4,78.49,0,Credit Card
+ORD-1548,CUST-407,2023-03-15,Jacket,Clothing,Central,372.6,3,109.4,0.1,UPI
+ORD-1549,CUST-408,2023-12-26,Headphones,Electronics,East,4267.0,5,965.56,0.15,PayPal
+ORD-1550,CUST-199,2023-04-02,Lipstick,Beauty,West,153.6,2,45.2,0.2,UPI
+ORD-1551,CUST-487,2023-05-20,Foundation,Beauty,West,185.25,5,34.86,0.05,Cash
+ORD-1552,CUST-143,2023-06-20,Sweater,Clothing,East,401.85,3,106.16,0.05,PayPal
+ORD-1553,CUST-366,2023-11-23,Lamp,Home & Furniture,North,2124.0,5,418.24,0.1,UPI
+ORD-1554,CUST-268,2023-09-04,Sneakers,Clothing,South,141.1,2,23.4,0.15,Debit Card
+ORD-1555,CUST-426,2023-03-31,Jeans,Clothing,West,331.2,3,85.49,0.2,Credit Card
+ORD-1556,CUST-210,2023-06-14,T-Shirt,Clothing,West,102.0,5,5.15,0.15,Debit Card
+ORD-1557,CUST-268,2023-11-12,Lamp,Home & Furniture,East,232.2,2,40.63,0.1,Debit Card
+ORD-1558,CUST-420,2023-01-02,Shampoo,Beauty,South,68,1,11.16,0,Debit Card
+ORD-1559,CUST-473,2023-03-31,Perfume,Beauty,Central,240.0,4,63.76,0.2,UPI
+ORD-1560,CUST-256,2023-05-12,Perfume,Beauty,West,185.25,5,10.14,0.05,Credit Card
+ORD-1561,CUST-383,2023-07-06,Tablet,Electronics,Central,3082.75,5,631.69,0.05,UPI
+ORD-1562,CUST-266,2023-12-10,Jeans,Clothing,North,115.9,1,19.73,0.05,Cash
+ORD-1563,CUST-102,2023-01-30,Laptop,Electronics,South,3070.8,4,653.16,0.1,PayPal
+ORD-1564,CUST-123,2023-10-22,Sweater,Clothing,South,32.4,1,9.22,0.1,PayPal
+ORD-1565,CUST-284,2023-05-28,Perfume,Beauty,South,210,5,35.02,0,Credit Card
+ORD-1566,CUST-246,2023-04-18,Headphones,Electronics,North,1135.2,3,106.63,0.2,Cash
+ORD-1567,CUST-221,2023-07-23,Desk,Home & Furniture,South,1584,4,116.29,0,Credit Card
+ORD-1568,CUST-274,2023-10-13,Lipstick,Beauty,East,242.25,3,51.34,0.05,Debit Card
+ORD-1569,CUST-276,2023-06-02,Face Cream,Beauty,North,232.75,5,64.27,0.05,UPI
+ORD-1570,CUST-398,2023-04-21,Bookshelf,Home & Furniture,East,230.4,4,56.91,0.1,Cash
+ORD-1571,CUST-107,2023-11-08,Desk,Home & Furniture,Central,261.0,2,69.13,0.1,Cash
+ORD-1572,CUST-223,2023-01-18,Smartphone,Electronics,West,2601.0,2,762.23,0.1,Credit Card
+ORD-1573,CUST-377,2023-11-02,Bookshelf,Home & Furniture,Central,91.8,1,19.88,0.15,Cash
+ORD-1574,CUST-112,2023-04-05,Office Chair,Home & Furniture,East,198.05,1,32.43,0.15,UPI
+ORD-1575,CUST-437,2023-06-05,Face Cream,Beauty,Central,196.65,3,44.23,0.05,Credit Card
+ORD-1576,CUST-427,2023-01-26,Face Cream,Beauty,South,84,3,13.09,0,Debit Card
+ORD-1577,CUST-293,2023-09-08,Perfume,Beauty,North,68,4,10.78,0,Debit Card
+ORD-1578,CUST-247,2023-11-18,Tablet,Electronics,East,2390.2,2,250.38,0.05,UPI
+ORD-1579,CUST-451,2023-09-13,Sweater,Clothing,North,710,5,168.75,0,Cash
+ORD-1580,CUST-281,2023-02-25,Office Chair,Home & Furniture,East,1299,3,130.01,0,Debit Card
+ORD-1581,CUST-157,2023-01-09,Bookshelf,Home & Furniture,Central,249.6,1,73.94,0.2,Debit Card
+ORD-1582,CUST-384,2023-04-03,Perfume,Beauty,East,44.65,1,2.38,0.05,Debit Card
+ORD-1583,CUST-220,2023-07-27,Sneakers,Clothing,South,440,4,112.33,0,Debit Card
+ORD-1584,CUST-149,2023-12-10,Tablet,Electronics,Central,1217.9,2,124.47,0.05,Debit Card
+ORD-1585,CUST-205,2023-10-27,Foundation,Beauty,East,109.25,5,8.73,0.05,Credit Card
+ORD-1586,CUST-435,2023-10-25,Jacket,Clothing,West,282.15,3,82.4,0.05,Credit Card
+ORD-1587,CUST-289,2023-10-14,Sweater,Clothing,Central,329.8,4,37.92,0.15,Debit Card
+ORD-1588,CUST-489,2023-11-01,Face Cream,Beauty,South,403.75,5,69.1,0.05,Cash
+ORD-1589,CUST-267,2023-07-19,Smartwatch,Electronics,East,4180,4,1127.29,0,PayPal
+ORD-1590,CUST-265,2023-03-02,Jeans,Clothing,South,580,5,172.34,0,PayPal
+ORD-1591,CUST-487,2023-05-09,Lamp,Home & Furniture,Central,1121.0,4,75.91,0.05,UPI
+ORD-1592,CUST-179,2023-04-26,Shampoo,Beauty,West,391.5,5,38.03,0.1,PayPal
+ORD-1593,CUST-282,2023-08-02,Tablet,Electronics,Central,361.6,1,51.05,0.2,UPI
+ORD-1594,CUST-383,2023-12-24,Perfume,Beauty,South,88.4,2,15.62,0.15,UPI
+ORD-1595,CUST-292,2023-02-06,Jacket,Clothing,Central,273.6,2,76.46,0.05,Cash
+ORD-1596,CUST-403,2023-01-18,Foundation,Beauty,Central,64.8,1,8.39,0.2,Credit Card
+ORD-1597,CUST-486,2023-10-05,Lipstick,Beauty,Central,253.8,3,37.66,0.1,PayPal
+ORD-1598,CUST-314,2023-04-22,Sweater,Clothing,North,117.9,1,20.11,0.1,Credit Card
+ORD-1599,CUST-308,2023-10-07,Sofa,Home & Furniture,West,1072.0,4,62.12,0.2,UPI
+ORD-1600,CUST-312,2023-11-20,Jacket,Clothing,Central,34.4,1,6.71,0.2,Cash
+ORD-1601,CUST-437,2023-05-14,Foundation,Beauty,West,136.8,2,29.78,0.05,Cash
+ORD-1602,CUST-248,2023-08-26,Smartphone,Electronics,West,1672.2,2,276.76,0.1,Debit Card
+ORD-1603,CUST-209,2023-04-24,Lipstick,Beauty,South,110.5,2,32.91,0.15,Debit Card
+ORD-1604,CUST-247,2023-05-06,Office Chair,Home & Furniture,East,1729.0,5,172.53,0.05,Debit Card
+ORD-1605,CUST-227,2023-07-17,Perfume,Beauty,Central,172.0,5,23.65,0.2,Debit Card
+ORD-1606,CUST-399,2023-03-27,Bookshelf,Home & Furniture,North,179.2,1,41.31,0.2,UPI
+ORD-1607,CUST-286,2023-08-27,Face Cream,Beauty,East,151.3,2,7.92,0.15,Debit Card
+ORD-1608,CUST-311,2023-07-14,Jacket,Clothing,West,128,1,6.72,0,Debit Card
+ORD-1609,CUST-102,2023-03-10,Smartphone,Electronics,South,2876.0,5,833.04,0.2,Cash
+ORD-1610,CUST-378,2023-03-26,Headphones,Electronics,East,540.9,1,158.14,0.1,Debit Card
+ORD-1611,CUST-358,2023-03-15,Foundation,Beauty,North,265.5,5,28.89,0.1,Credit Card
+ORD-1612,CUST-324,2023-07-15,Smartwatch,Electronics,East,5332.5,5,296.99,0.1,PayPal
+ORD-1613,CUST-154,2023-09-22,Bookshelf,Home & Furniture,North,880,5,256.25,0,PayPal
+ORD-1614,CUST-257,2023-12-20,Bookshelf,Home & Furniture,South,458,2,131.5,0,PayPal
+ORD-1615,CUST-366,2023-10-05,Bookshelf,Home & Furniture,East,324,4,87.83,0,UPI
+ORD-1616,CUST-495,2023-03-01,Perfume,Beauty,West,318.75,5,88.95,0.15,UPI
+ORD-1617,CUST-416,2023-03-28,Smartphone,Electronics,East,3720.6,3,1094.6,0.1,Debit Card
+ORD-1618,CUST-138,2023-07-08,T-Shirt,Clothing,North,183.6,4,46.22,0.1,Credit Card
+ORD-1619,CUST-101,2023-12-01,Jacket,Clothing,Central,229.5,3,66.74,0.1,Credit Card
+ORD-1620,CUST-129,2023-04-27,Lipstick,Beauty,West,76.0,1,20.89,0.05,Debit Card
+ORD-1621,CUST-330,2023-05-14,Smartwatch,Electronics,East,4515,5,974.61,0,Cash
+ORD-1622,CUST-236,2023-10-01,Bookshelf,Home & Furniture,North,849.6,2,187.69,0.1,Credit Card
+ORD-1623,CUST-275,2023-08-13,Bookshelf,Home & Furniture,South,745,5,75.28,0,PayPal
+ORD-1624,CUST-159,2023-09-04,Tablet,Electronics,South,3339.0,5,956.89,0.1,UPI
+ORD-1625,CUST-463,2023-12-18,Shampoo,Beauty,North,229.5,5,37.64,0.15,Cash
+ORD-1626,CUST-282,2023-07-10,Headphones,Electronics,East,263,1,54.74,0,UPI
+ORD-1627,CUST-381,2023-11-27,Bookshelf,Home & Furniture,Central,1217.7,3,124.94,0.1,Debit Card
+ORD-1628,CUST-129,2023-04-05,Lamp,Home & Furniture,East,120.7,1,24.45,0.15,Cash
+ORD-1629,CUST-156,2023-06-06,Jacket,Clothing,North,422.4,4,71.55,0.2,Debit Card
+ORD-1630,CUST-489,2023-02-13,Shampoo,Beauty,East,49.5,1,5.92,0.1,PayPal
+ORD-1631,CUST-233,2023-06-15,Smartwatch,Electronics,North,2313.6,2,188.18,0.2,PayPal
+ORD-1632,CUST-230,2023-02-18,Smartwatch,Electronics,East,658.35,3,92.3,0.05,Debit Card
+ORD-1633,CUST-253,2023-09-07,Smartwatch,Electronics,West,2071.0,2,546.69,0.05,Credit Card
+ORD-1634,CUST-408,2023-01-19,Headphones,Electronics,North,3030,3,637.48,0,PayPal
+ORD-1635,CUST-291,2023-12-24,Jacket,Clothing,East,93.1,1,9.05,0.05,Debit Card
+ORD-1636,CUST-194,2023-06-14,Office Chair,Home & Furniture,West,705.6,4,150.4,0.1,UPI
+ORD-1637,CUST-254,2023-07-12,Perfume,Beauty,West,50.4,2,3.12,0.1,PayPal
+ORD-1638,CUST-456,2023-12-16,Office Chair,Home & Furniture,East,337.6,2,91.79,0.2,UPI
+ORD-1639,CUST-386,2023-02-21,Shampoo,Beauty,East,216.6,3,46.76,0.05,Cash
+ORD-1640,CUST-420,2023-04-04,Headphones,Electronics,East,2289.6,2,321.69,0.1,UPI
+ORD-1641,CUST-121,2023-03-27,Shampoo,Beauty,East,250.75,5,74.76,0.15,Cash
+ORD-1642,CUST-281,2023-01-29,Sneakers,Clothing,West,41.8,2,6.44,0.05,UPI
+ORD-1643,CUST-226,2023-07-25,Shampoo,Beauty,East,44.2,1,8.18,0.15,Debit Card
+ORD-1644,CUST-232,2023-07-30,Headphones,Electronics,West,591.6,1,75.71,0.15,UPI
+ORD-1645,CUST-128,2023-08-13,Smartwatch,Electronics,West,592.0,5,151.5,0.2,Debit Card
+ORD-1646,CUST-474,2023-08-11,Desk,Home & Furniture,Central,624.6,2,139.75,0.1,Debit Card
+ORD-1647,CUST-305,2023-02-11,Tablet,Electronics,East,1233.1,1,70.81,0.05,Credit Card
+ORD-1648,CUST-456,2023-09-06,Foundation,Beauty,Central,207.9,3,32.61,0.1,Credit Card
+ORD-1649,CUST-148,2023-09-30,Sofa,Home & Furniture,East,1145.7,3,64.2,0.05,Cash
+ORD-1650,CUST-343,2023-07-14,Shampoo,Beauty,North,242.25,5,47.95,0.05,Credit Card
+ORD-1651,CUST-200,2023-07-14,Office Chair,Home & Furniture,South,592.0,2,168.15,0.2,Debit Card
+ORD-1652,CUST-131,2023-07-01,Smartphone,Electronics,West,1131,3,57.41,0,Credit Card
+ORD-1653,CUST-442,2023-09-16,Laptop,Electronics,South,1418.4,3,393.45,0.2,Debit Card
+ORD-1654,CUST-215,2023-06-09,Smartphone,Electronics,Central,3117.6,4,852.92,0.1,Debit Card
+ORD-1655,CUST-398,2023-10-26,Smartwatch,Electronics,East,422,1,90.77,0,UPI
+ORD-1656,CUST-111,2023-08-15,Lamp,Home & Furniture,Central,1190.0,4,209.8,0.15,Cash
+ORD-1657,CUST-128,2023-09-11,Foundation,Beauty,South,332,4,52.28,0,UPI
+ORD-1658,CUST-117,2023-02-19,Sweater,Clothing,Central,53.2,2,5.27,0.05,Debit Card
+ORD-1659,CUST-267,2023-04-12,Perfume,Beauty,West,156.8,2,10.03,0.2,Debit Card
+ORD-1660,CUST-453,2023-07-27,Shampoo,Beauty,East,72.0,5,18.14,0.2,Debit Card
+ORD-1661,CUST-391,2023-02-04,Laptop,Electronics,North,6555.0,5,831.44,0.05,Credit Card
+ORD-1662,CUST-248,2023-05-08,Sneakers,Clothing,Central,382.5,3,72.67,0.15,Credit Card
+ORD-1663,CUST-206,2023-07-25,Smartwatch,Electronics,East,936.0,5,198.73,0.2,Credit Card
+ORD-1664,CUST-346,2023-02-09,Sofa,Home & Furniture,North,1117.2,4,287.48,0.05,Cash
+ORD-1665,CUST-350,2023-12-15,T-Shirt,Clothing,East,484.5,5,93.79,0.05,UPI
+ORD-1666,CUST-313,2023-06-09,Jeans,Clothing,East,125.8,2,13.76,0.15,Cash
+ORD-1667,CUST-490,2023-10-26,Office Chair,Home & Furniture,West,931.2,4,137.64,0.2,PayPal
+ORD-1668,CUST-215,2023-07-24,Shampoo,Beauty,East,275.5,5,37.97,0.05,Debit Card
+ORD-1669,CUST-107,2023-05-10,Office Chair,Home & Furniture,West,209.95,1,57.43,0.05,Credit Card
+ORD-1670,CUST-134,2023-03-29,Sofa,Home & Furniture,South,76.5,1,10.16,0.15,PayPal
+ORD-1671,CUST-223,2023-05-04,Sofa,Home & Furniture,East,620.8,4,182.16,0.2,Credit Card
+ORD-1672,CUST-442,2023-07-12,Perfume,Beauty,West,83.7,1,24.61,0.1,PayPal
+ORD-1673,CUST-421,2023-05-25,Jeans,Clothing,Central,88.8,1,9.81,0.2,UPI
+ORD-1674,CUST-430,2023-08-18,Bookshelf,Home & Furniture,West,1793.6,4,292.58,0.05,Credit Card
+ORD-1675,CUST-334,2023-08-07,Headphones,Electronics,West,1188.0,1,119.33,0.1,UPI
+ORD-1676,CUST-168,2023-02-14,Foundation,Beauty,Central,66.4,1,11.4,0.2,Debit Card
+ORD-1677,CUST-126,2023-07-25,Bookshelf,Home & Furniture,South,984.2,4,134.91,0.05,UPI
+ORD-1678,CUST-204,2023-12-21,Smartphone,Electronics,North,2030,5,365.67,0,Debit Card
+ORD-1679,CUST-242,2023-04-12,T-Shirt,Clothing,East,181.8,2,48.62,0.1,Debit Card
+ORD-1680,CUST-330,2023-04-22,Lamp,Home & Furniture,South,270.0,5,59.91,0.1,Credit Card
+ORD-1681,CUST-466,2023-06-02,Laptop,Electronics,Central,909.9,1,236.43,0.1,PayPal
+ORD-1682,CUST-147,2023-09-17,Perfume,Beauty,North,85,5,8.01,0,Credit Card
+ORD-1683,CUST-483,2023-01-14,Jacket,Clothing,East,570.0,4,128.17,0.05,Cash
+ORD-1684,CUST-129,2023-12-30,Lamp,Home & Furniture,North,979.2,4,174.15,0.2,Debit Card
+ORD-1685,CUST-143,2023-03-11,Desk,Home & Furniture,East,243.0,3,60.24,0.1,UPI
+ORD-1686,CUST-169,2023-02-08,Desk,Home & Furniture,West,1033.2,4,283.59,0.1,PayPal
+ORD-1687,CUST-478,2023-04-26,Shampoo,Beauty,Central,150,2,27.52,0,Credit Card
+ORD-1688,CUST-253,2023-01-06,Lipstick,Beauty,North,152.0,5,8.9,0.2,Credit Card
+ORD-1689,CUST-163,2023-06-08,Shampoo,Beauty,Central,103.5,5,26.42,0.1,PayPal
+ORD-1690,CUST-103,2023-04-04,Office Chair,Home & Furniture,East,650.4,3,164.77,0.2,Debit Card
+ORD-1691,CUST-434,2023-02-10,Headphones,Electronics,East,1447.2,2,274.6,0.1,UPI
+ORD-1692,CUST-241,2023-08-24,Office Chair,Home & Furniture,North,264.1,2,54.53,0.05,PayPal
+ORD-1693,CUST-229,2023-06-23,Foundation,Beauty,Central,81.6,1,9.71,0.15,Debit Card
+ORD-1694,CUST-286,2023-07-25,Lipstick,Beauty,West,79.9,1,17.97,0.15,PayPal
+ORD-1695,CUST-489,2023-10-14,Tablet,Electronics,South,2185.95,3,414.12,0.05,PayPal
+ORD-1696,CUST-201,2023-12-08,Lamp,Home & Furniture,North,756.0,2,194.68,0.1,Cash
+ORD-1697,CUST-367,2023-08-26,Smartphone,Electronics,Central,5470,5,619.78,0,Cash
+ORD-1698,CUST-175,2023-01-11,Sneakers,Clothing,South,165.6,2,35.55,0.1,UPI
+ORD-1699,CUST-120,2023-04-03,Sofa,Home & Furniture,South,799.0,4,124.31,0.15,Cash
+ORD-1700,CUST-329,2023-07-13,Face Cream,Beauty,South,258.4,4,50.68,0.05,PayPal
+ORD-1701,CUST-290,2023-02-25,Laptop,Electronics,East,1808.8,2,444.12,0.05,UPI
+ORD-1702,CUST-269,2023-10-18,Sweater,Clothing,East,274.5,5,53.26,0.1,UPI
+ORD-1703,CUST-349,2023-09-24,Smartwatch,Electronics,East,1243.2,3,213.1,0.2,Cash
+ORD-1704,CUST-474,2023-08-04,Shampoo,Beauty,North,77,1,16.74,0,Cash
+ORD-1705,CUST-287,2023-06-22,Jeans,Clothing,North,81.6,3,10.34,0.15,UPI
+ORD-1706,CUST-286,2023-12-15,Desk,Home & Furniture,Central,2294.25,5,319.01,0.05,UPI
+ORD-1707,CUST-327,2023-02-01,Foundation,Beauty,South,58.9,2,10.32,0.05,UPI
+ORD-1708,CUST-223,2023-10-30,Sofa,Home & Furniture,North,948.0,3,115.77,0.2,PayPal
+ORD-1709,CUST-350,2023-11-08,Face Cream,Beauty,South,73.6,2,5.86,0.2,Cash
+ORD-1710,CUST-363,2023-04-13,Shampoo,Beauty,North,308,4,23.31,0,UPI
+ORD-1711,CUST-219,2023-01-08,Office Chair,Home & Furniture,North,498.75,5,134.42,0.05,PayPal
+ORD-1712,CUST-181,2023-04-30,Bookshelf,Home & Furniture,Central,640.3,2,35.78,0.05,UPI
+ORD-1713,CUST-166,2023-12-04,Lipstick,Beauty,South,240.3,3,54.3,0.1,Credit Card
+ORD-1714,CUST-292,2023-11-03,T-Shirt,Clothing,Central,424.8,4,93.33,0.1,Cash
+ORD-1715,CUST-482,2023-09-14,Jacket,Clothing,South,96.0,5,19.06,0.2,Cash
+ORD-1716,CUST-360,2023-02-10,Office Chair,Home & Furniture,South,768,2,93.2,0,PayPal
+ORD-1717,CUST-305,2023-12-27,Jeans,Clothing,West,83,1,5.11,0,Debit Card
+ORD-1718,CUST-124,2023-09-16,Office Chair,Home & Furniture,East,85.6,1,4.72,0.2,Debit Card
+ORD-1719,CUST-363,2023-08-27,Face Cream,Beauty,South,395,5,67.75,0,UPI
+ORD-1720,CUST-154,2023-12-18,Desk,Home & Furniture,East,1480,4,174.46,0,PayPal
+ORD-1721,CUST-389,2023-11-06,Bookshelf,Home & Furniture,South,464.1,2,103.97,0.15,Debit Card
+ORD-1722,CUST-448,2023-02-23,Perfume,Beauty,East,67.5,3,6.35,0.1,Cash
+ORD-1723,CUST-165,2023-09-26,Foundation,Beauty,South,68.4,1,12.52,0.05,Credit Card
+ORD-1724,CUST-118,2023-08-21,Lamp,Home & Furniture,East,363.6,1,54.21,0.1,PayPal
+ORD-1725,CUST-160,2023-01-14,Perfume,Beauty,South,475,5,136.17,0,PayPal
+ORD-1726,CUST-220,2023-05-07,Lipstick,Beauty,West,129.2,4,10.4,0.05,UPI
+ORD-1727,CUST-403,2023-01-20,Smartwatch,Electronics,East,747.9,1,222.53,0.1,UPI
+ORD-1728,CUST-398,2023-02-11,T-Shirt,Clothing,Central,500.4,4,82.4,0.1,PayPal
+ORD-1729,CUST-158,2023-12-22,Sneakers,Clothing,East,28.5,1,3.21,0.05,Debit Card
+ORD-1730,CUST-465,2023-07-11,Bookshelf,Home & Furniture,South,1242.0,5,137.82,0.1,Debit Card
+ORD-1731,CUST-214,2023-05-22,Sweater,Clothing,Central,160.2,2,34.37,0.1,Cash
+ORD-1732,CUST-275,2023-02-13,Sweater,Clothing,West,233.6,4,62.43,0.2,Cash
+ORD-1733,CUST-279,2023-04-05,Smartphone,Electronics,South,455.6,2,99.38,0.15,UPI
+ORD-1734,CUST-165,2023-02-15,Perfume,Beauty,South,112.0,5,32.33,0.2,Cash
+ORD-1735,CUST-396,2023-03-12,Sweater,Clothing,South,156.75,5,44.42,0.05,PayPal
+ORD-1736,CUST-237,2023-10-04,Tablet,Electronics,Central,218,2,14.37,0,UPI
+ORD-1737,CUST-113,2023-02-12,Perfume,Beauty,West,189.0,3,35.76,0.1,UPI
+ORD-1738,CUST-306,2023-04-29,Lamp,Home & Furniture,East,1190.0,5,303.58,0.15,Cash
+ORD-1739,CUST-338,2023-03-26,Jeans,Clothing,West,408.0,4,69.08,0.15,PayPal
+ORD-1740,CUST-435,2023-11-18,Face Cream,Beauty,South,59.2,2,7.78,0.2,Debit Card
+ORD-1741,CUST-387,2023-10-07,Sneakers,Clothing,East,184.0,5,16.1,0.2,Debit Card
+ORD-1742,CUST-424,2023-02-17,Jeans,Clothing,East,142.5,2,39.82,0.05,Debit Card
+ORD-1743,CUST-499,2023-10-22,Jacket,Clothing,East,120,5,15.71,0,Cash
+ORD-1744,CUST-500,2023-06-08,Sneakers,Clothing,North,91.8,1,10.19,0.1,UPI
+ORD-1745,CUST-422,2023-03-08,Foundation,Beauty,North,127.5,2,33.48,0.15,Cash
+ORD-1746,CUST-338,2023-05-30,Jacket,Clothing,Central,80.0,4,10.84,0.2,PayPal
+ORD-1747,CUST-218,2023-11-05,Jacket,Clothing,North,76.5,1,5.36,0.1,Cash
+ORD-1748,CUST-427,2023-03-30,Tablet,Electronics,Central,935.75,5,107.31,0.05,Credit Card
+ORD-1749,CUST-111,2023-12-28,Jacket,Clothing,East,459.8,4,132.76,0.05,Cash
+ORD-1750,CUST-329,2023-03-08,Sneakers,Clothing,South,61.6,1,13.0,0.2,Cash
+ORD-1751,CUST-393,2023-05-16,Laptop,Electronics,Central,2500.2,2,462.04,0.1,Credit Card
+ORD-1752,CUST-279,2023-07-15,Tablet,Electronics,East,881.6,1,49.86,0.2,PayPal
+ORD-1753,CUST-233,2023-08-29,Tablet,Electronics,South,2228.4,4,526.77,0.1,PayPal
+ORD-1754,CUST-121,2023-10-03,Office Chair,Home & Furniture,West,1126.25,5,285.96,0.15,Debit Card
+ORD-1755,CUST-207,2023-04-01,Smartwatch,Electronics,Central,3580.2,3,816.41,0.1,PayPal
+ORD-1756,CUST-362,2023-03-15,Sneakers,Clothing,North,111.15,1,24.09,0.05,PayPal
+ORD-1757,CUST-415,2023-07-02,Smartphone,Electronics,North,1273.3,2,273.99,0.15,Debit Card
+ORD-1758,CUST-191,2023-11-24,Sneakers,Clothing,West,633.25,5,97.27,0.15,PayPal
+ORD-1759,CUST-166,2023-07-12,Office Chair,Home & Furniture,Central,204.8,2,32.99,0.2,PayPal
+ORD-1760,CUST-253,2023-10-28,Bookshelf,Home & Furniture,South,785.7,3,187.58,0.1,Cash
+ORD-1761,CUST-459,2023-11-29,Shampoo,Beauty,West,113.4,3,8.68,0.1,PayPal
+ORD-1762,CUST-244,2023-08-10,Lipstick,Beauty,South,81.6,2,11.59,0.15,Cash
+ORD-1763,CUST-326,2023-10-23,Foundation,Beauty,West,182,2,51.22,0,PayPal
+ORD-1764,CUST-121,2023-08-29,Foundation,Beauty,West,96,1,14.36,0,PayPal
+ORD-1765,CUST-397,2023-06-01,Smartwatch,Electronics,South,4788.0,4,1351.98,0.05,UPI
+ORD-1766,CUST-140,2023-08-21,Smartwatch,Electronics,South,761,1,90.68,0,UPI
+ORD-1767,CUST-332,2023-03-08,Lamp,Home & Furniture,South,2128.0,5,260.6,0.05,PayPal
+ORD-1768,CUST-414,2023-05-18,Jacket,Clothing,East,516,4,95.65,0,PayPal
+ORD-1769,CUST-226,2023-04-02,Sneakers,Clothing,North,258.4,4,43.52,0.05,UPI
+ORD-1770,CUST-167,2023-07-24,Desk,Home & Furniture,West,818.4,3,138.45,0.2,PayPal
+ORD-1771,CUST-267,2023-05-01,Perfume,Beauty,North,309.4,4,47.25,0.15,UPI
+ORD-1772,CUST-418,2023-03-21,Jacket,Clothing,East,285.0,3,57.23,0.05,Debit Card
+ORD-1773,CUST-319,2023-11-08,Laptop,Electronics,West,1628,2,391.84,0,Debit Card
+ORD-1774,CUST-487,2023-02-02,Tablet,Electronics,West,2008.8,3,582.58,0.2,PayPal
+ORD-1775,CUST-280,2023-05-10,Sofa,Home & Furniture,East,977.55,3,245.56,0.05,Cash
+ORD-1776,CUST-235,2023-08-02,Jeans,Clothing,East,81.6,3,17.58,0.15,Credit Card
+ORD-1777,CUST-320,2023-08-19,Lipstick,Beauty,Central,237.6,3,64.32,0.1,PayPal
+ORD-1778,CUST-229,2023-05-10,Sofa,Home & Furniture,South,633.6,4,47.24,0.2,UPI
+ORD-1779,CUST-245,2023-08-20,Jeans,Clothing,Central,472.6,4,138.53,0.15,Debit Card
+ORD-1780,CUST-307,2023-05-29,Desk,Home & Furniture,East,535.8,2,38.57,0.05,Debit Card
+ORD-1781,CUST-323,2023-03-12,Face Cream,Beauty,South,38.7,1,5.34,0.1,UPI
+ORD-1782,CUST-272,2023-04-29,Lipstick,Beauty,Central,81.0,2,21.47,0.1,PayPal
+ORD-1783,CUST-325,2023-06-01,Smartwatch,Electronics,South,5328.0,5,452.3,0.1,Debit Card
+ORD-1784,CUST-119,2023-12-29,Foundation,Beauty,South,21.6,1,2.33,0.2,Debit Card
+ORD-1785,CUST-308,2023-11-07,Sweater,Clothing,South,266.4,4,19.43,0.1,Credit Card
+ORD-1786,CUST-128,2023-02-17,Sweater,Clothing,East,104.8,1,6.53,0.2,PayPal
+ORD-1787,CUST-176,2023-10-15,Smartphone,Electronics,East,733.5,1,151.47,0.1,Credit Card
+ORD-1788,CUST-437,2023-09-09,Sofa,Home & Furniture,East,1337.6,4,237.98,0.05,UPI
+ORD-1789,CUST-418,2023-03-20,Bookshelf,Home & Furniture,East,1117.2,3,232.82,0.05,UPI
+ORD-1790,CUST-426,2023-03-09,Face Cream,Beauty,East,115.2,4,11.87,0.1,UPI
+ORD-1791,CUST-200,2023-06-26,T-Shirt,Clothing,North,185.6,4,49.08,0.2,Credit Card
+ORD-1792,CUST-345,2023-02-09,Sneakers,Clothing,Central,367.65,3,98.58,0.05,Cash
+ORD-1793,CUST-327,2023-12-17,Jeans,Clothing,East,432,3,101.83,0,Debit Card
+ORD-1794,CUST-373,2023-11-09,Sneakers,Clothing,South,157.5,5,9.31,0.1,Cash
+ORD-1795,CUST-197,2023-05-25,Sofa,Home & Furniture,Central,170.85,3,44.28,0.15,Debit Card
+ORD-1796,CUST-133,2023-01-05,Sweater,Clothing,Central,199.2,3,27.35,0.2,Cash
+ORD-1797,CUST-198,2023-03-02,T-Shirt,Clothing,East,66.3,3,16.01,0.15,UPI
+ORD-1798,CUST-370,2023-04-08,Sofa,Home & Furniture,South,396.15,1,30.91,0.05,Debit Card
+ORD-1799,CUST-499,2023-08-05,Jacket,Clothing,West,163.2,4,18.24,0.15,PayPal
+ORD-1800,CUST-194,2023-12-24,Jeans,Clothing,East,490,5,132.04,0,Debit Card
+ORD-1801,CUST-344,2023-06-18,T-Shirt,Clothing,South,280,4,40.32,0,Cash
+ORD-1802,CUST-114,2023-12-29,Lipstick,Beauty,South,78,2,11.14,0,PayPal
+ORD-1803,CUST-261,2023-09-27,Perfume,Beauty,South,255.0,3,65.76,0.15,UPI
+ORD-1804,CUST-115,2023-10-07,Tablet,Electronics,North,3037.5,3,366.26,0.1,PayPal
+ORD-1805,CUST-376,2023-09-20,Sneakers,Clothing,South,252.0,2,38.35,0.1,UPI
+ORD-1806,CUST-387,2023-01-08,Desk,Home & Furniture,East,395.25,1,47.08,0.15,Credit Card
+ORD-1807,CUST-284,2023-08-11,Perfume,Beauty,Central,288.0,4,47.04,0.1,Credit Card
+ORD-1808,CUST-163,2023-09-27,Office Chair,Home & Furniture,North,390.45,1,23.05,0.05,UPI
+ORD-1809,CUST-219,2023-09-24,Smartwatch,Electronics,West,912.6,2,144.45,0.1,PayPal
+ORD-1810,CUST-361,2023-01-11,Lipstick,Beauty,East,124.1,2,31.74,0.15,PayPal
+ORD-1811,CUST-420,2023-08-14,Desk,Home & Furniture,West,164.9,1,41.37,0.15,Credit Card
+ORD-1812,CUST-162,2023-07-13,Sweater,Clothing,North,524.4,4,149.42,0.05,UPI
+ORD-1813,CUST-356,2023-04-05,Jeans,Clothing,East,339.15,3,36.26,0.15,UPI
+ORD-1814,CUST-119,2023-06-20,Face Cream,Beauty,Central,73.6,4,4.44,0.2,Credit Card
+ORD-1815,CUST-406,2023-03-09,Sneakers,Clothing,East,49.3,2,2.91,0.15,Debit Card
+ORD-1816,CUST-377,2023-06-28,Tablet,Electronics,Central,2850.0,2,663.01,0.05,Debit Card
+ORD-1817,CUST-184,2023-08-18,Smartwatch,Electronics,South,640.8,1,179.31,0.1,PayPal
+ORD-1818,CUST-155,2023-08-10,Jacket,Clothing,South,36.55,1,9.39,0.15,Cash
+ORD-1819,CUST-104,2023-03-23,Perfume,Beauty,West,71.2,1,10.03,0.2,Cash
+ORD-1820,CUST-308,2023-07-25,T-Shirt,Clothing,South,210.6,2,39.22,0.1,Cash
+ORD-1821,CUST-155,2023-12-02,Headphones,Electronics,Central,235.6,1,35.32,0.05,Cash
+ORD-1822,CUST-244,2023-07-29,Office Chair,Home & Furniture,North,588.6,3,40.66,0.1,Cash
+ORD-1823,CUST-334,2023-10-02,Lipstick,Beauty,West,35.7,1,9.91,0.15,PayPal
+ORD-1824,CUST-202,2023-03-06,Sneakers,Clothing,Central,79.2,3,23.72,0.2,Debit Card
+ORD-1825,CUST-288,2023-07-11,Face Cream,Beauty,Central,427.5,5,33.92,0.05,UPI
+ORD-1826,CUST-390,2023-10-04,Sweater,Clothing,East,185.6,2,23.66,0.2,Debit Card
+ORD-1827,CUST-379,2023-03-10,Jeans,Clothing,East,335.75,5,64.17,0.15,UPI
+ORD-1828,CUST-215,2023-02-24,Desk,Home & Furniture,West,1244.4,4,295.58,0.15,Credit Card
+ORD-1829,CUST-318,2023-11-26,Sofa,Home & Furniture,West,302.4,3,66.73,0.2,Cash
+ORD-1830,CUST-273,2023-03-28,Jacket,Clothing,North,52.25,1,13.45,0.05,Debit Card
+ORD-1831,CUST-234,2023-11-09,Jacket,Clothing,Central,196.8,2,49.82,0.2,PayPal
+ORD-1832,CUST-473,2023-03-06,Perfume,Beauty,West,28.8,2,2.28,0.2,Debit Card
+ORD-1833,CUST-412,2023-03-12,Sweater,Clothing,West,254,2,74.1,0,Credit Card
+ORD-1834,CUST-176,2023-05-23,Lamp,Home & Furniture,North,472.6,2,90.11,0.15,Credit Card
+ORD-1835,CUST-252,2023-02-06,Foundation,Beauty,South,344.0,5,23.93,0.2,Cash
+ORD-1836,CUST-262,2023-06-27,Tablet,Electronics,East,3100.8,4,778.28,0.05,Credit Card
+ORD-1837,CUST-257,2023-01-22,Smartphone,Electronics,East,840,4,127.07,0,Credit Card
+ORD-1838,CUST-321,2023-04-30,Headphones,Electronics,South,5608.0,5,594.8,0.2,Cash
+ORD-1839,CUST-171,2023-04-04,Lamp,Home & Furniture,West,658.8,3,35.4,0.1,Cash
+ORD-1840,CUST-126,2023-11-08,Shampoo,Beauty,North,267.3,3,66.97,0.1,Cash
+ORD-1841,CUST-352,2023-02-14,T-Shirt,Clothing,East,169.2,2,47.2,0.1,Cash
+ORD-1842,CUST-294,2023-02-04,Sneakers,Clothing,North,131.4,1,26.96,0.1,PayPal
+ORD-1843,CUST-475,2023-01-23,Office Chair,Home & Furniture,North,1315.8,4,341.54,0.15,Debit Card
+ORD-1844,CUST-234,2023-07-01,Face Cream,Beauty,Central,66,3,8.93,0,UPI
+ORD-1845,CUST-333,2023-08-09,Smartphone,Electronics,North,500.8,2,32.23,0.2,Credit Card
+ORD-1846,CUST-291,2023-02-28,T-Shirt,Clothing,South,128,2,35.1,0,PayPal
+ORD-1847,CUST-128,2023-06-28,Headphones,Electronics,Central,1713.6,3,508.22,0.2,PayPal
+ORD-1848,CUST-379,2023-03-27,Jeans,Clothing,Central,60.8,1,5.66,0.05,Cash
+ORD-1849,CUST-294,2023-10-26,Shampoo,Beauty,South,40,2,9.79,0,UPI
+ORD-1850,CUST-107,2023-08-15,Sneakers,Clothing,West,115.6,2,14.92,0.15,Debit Card
+ORD-1851,CUST-312,2023-10-29,Tablet,Electronics,South,934.8,4,272.57,0.05,Credit Card
+ORD-1852,CUST-277,2023-03-25,Face Cream,Beauty,West,150,2,44.12,0,PayPal
+ORD-1853,CUST-444,2023-08-20,Tablet,Electronics,Central,6217.75,5,1471.76,0.05,Debit Card
+ORD-1854,CUST-382,2023-02-18,Smartwatch,Electronics,East,2461.6,4,725.92,0.15,PayPal
+ORD-1855,CUST-291,2023-05-01,Headphones,Electronics,East,759.6,1,124.64,0.1,UPI
+ORD-1856,CUST-461,2023-08-20,Perfume,Beauty,North,132,4,34.38,0,Debit Card
+ORD-1857,CUST-388,2023-10-10,Foundation,Beauty,West,129,3,36.23,0,Debit Card
+ORD-1858,CUST-186,2023-12-28,Jeans,Clothing,South,251.1,3,46.88,0.1,Debit Card
+ORD-1859,CUST-276,2023-06-03,Desk,Home & Furniture,North,1535,5,329.82,0,Credit Card
+ORD-1860,CUST-493,2023-01-29,Sweater,Clothing,West,108.0,5,26.13,0.2,UPI
+ORD-1861,CUST-442,2023-05-02,Laptop,Electronics,West,338.2,1,57.47,0.05,UPI
+ORD-1862,CUST-114,2023-02-08,Sneakers,Clothing,South,87.4,2,12.66,0.05,Credit Card
+ORD-1863,CUST-226,2023-08-29,Sofa,Home & Furniture,East,1314,3,340.73,0,Cash
+ORD-1864,CUST-124,2023-04-14,Sweater,Clothing,South,328.5,5,67.6,0.1,UPI
+ORD-1865,CUST-409,2023-07-22,Bookshelf,Home & Furniture,East,1043.1,3,174.41,0.05,Debit Card
+ORD-1866,CUST-412,2023-12-02,Laptop,Electronics,East,1347.1,1,376.87,0.05,PayPal
+ORD-1867,CUST-177,2023-12-17,T-Shirt,Clothing,West,295.2,3,64.83,0.2,PayPal
+ORD-1868,CUST-144,2023-10-02,Jacket,Clothing,West,569.5,5,139.38,0.15,UPI
+ORD-1869,CUST-402,2023-06-10,Smartwatch,Electronics,Central,918,2,262.19,0,Credit Card
+ORD-1870,CUST-249,2023-06-09,Sofa,Home & Furniture,East,408.0,2,77.76,0.15,UPI
+ORD-1871,CUST-368,2023-04-20,Headphones,Electronics,East,3420.4,4,350.91,0.15,Cash
+ORD-1872,CUST-332,2023-06-02,Jacket,Clothing,East,84,4,14.02,0,Credit Card
+ORD-1873,CUST-323,2023-04-09,Foundation,Beauty,Central,91.8,2,10.58,0.15,PayPal
+ORD-1874,CUST-157,2023-08-30,Smartphone,Electronics,Central,1778,2,428.73,0,Cash
+ORD-1875,CUST-421,2023-09-27,Sweater,Clothing,South,252.8,4,41.98,0.2,UPI
+ORD-1876,CUST-211,2023-06-20,Foundation,Beauty,South,77.35,1,17.74,0.15,PayPal
+ORD-1877,CUST-229,2023-01-09,T-Shirt,Clothing,West,562.4,4,123.86,0.05,Cash
+ORD-1878,CUST-330,2023-06-29,Sweater,Clothing,East,238.0,4,30.95,0.15,PayPal
+ORD-1879,CUST-412,2023-11-21,Laptop,Electronics,North,1137.6,1,267.91,0.2,Debit Card
+ORD-1880,CUST-339,2023-07-25,Shampoo,Beauty,East,53.55,3,4.14,0.15,Credit Card
+ORD-1881,CUST-394,2023-02-27,T-Shirt,Clothing,North,416,4,101.91,0,Credit Card
+ORD-1882,CUST-103,2023-07-26,Headphones,Electronics,Central,425.0,2,120.25,0.15,UPI
+ORD-1883,CUST-474,2023-04-30,Lipstick,Beauty,West,45.6,2,9.1,0.05,Cash
+ORD-1884,CUST-455,2023-01-25,Smartphone,Electronics,West,2976,4,183.27,0,Credit Card
+ORD-1885,CUST-185,2023-06-18,Laptop,Electronics,East,102,1,20.13,0,Credit Card
+ORD-1886,CUST-355,2023-07-10,Perfume,Beauty,North,86.7,2,12.53,0.15,Debit Card
+ORD-1887,CUST-324,2023-06-29,Sofa,Home & Furniture,North,312,1,63.1,0,Debit Card
+ORD-1888,CUST-352,2023-12-17,Bookshelf,Home & Furniture,Central,399.0,4,101.15,0.05,UPI
+ORD-1889,CUST-206,2023-06-05,Smartwatch,Electronics,East,1283,1,181.99,0,PayPal
+ORD-1890,CUST-185,2023-07-09,Jacket,Clothing,West,424,4,83.5,0,Credit Card
+ORD-1891,CUST-330,2023-08-10,Laptop,Electronics,East,1449.0,5,337.21,0.1,Debit Card
+ORD-1892,CUST-232,2023-02-04,Lipstick,Beauty,Central,94,2,7.68,0,UPI
+ORD-1893,CUST-124,2023-01-18,Desk,Home & Furniture,South,104.55,1,16.7,0.15,Debit Card
+ORD-1894,CUST-117,2023-11-06,Sofa,Home & Furniture,West,368.6,1,36.42,0.05,Debit Card
+ORD-1895,CUST-206,2023-08-24,Lipstick,Beauty,South,41.8,1,8.81,0.05,Debit Card
+ORD-1896,CUST-326,2023-02-15,Sneakers,Clothing,West,144.0,5,21.47,0.1,UPI
+ORD-1897,CUST-450,2023-11-07,Sofa,Home & Furniture,South,275,5,69.41,0,Credit Card
+ORD-1898,CUST-500,2023-05-21,Lipstick,Beauty,West,106.2,2,17.16,0.1,Debit Card
+ORD-1899,CUST-308,2023-09-23,Face Cream,Beauty,Central,163.4,2,11.29,0.05,Cash
+ORD-1900,CUST-156,2023-11-19,Face Cream,Beauty,South,233.7,3,23.66,0.05,Debit Card
+ORD-1901,CUST-398,2023-05-04,Office Chair,Home & Furniture,North,932,4,145.77,0,PayPal
+ORD-1902,CUST-153,2023-02-06,Jeans,Clothing,West,178.2,2,28.11,0.1,Cash
+ORD-1903,CUST-381,2023-08-06,Sweater,Clothing,West,427.5,3,71.08,0.05,PayPal
+ORD-1904,CUST-375,2023-09-09,Lipstick,Beauty,East,98.8,2,20.34,0.05,UPI
+ORD-1905,CUST-388,2023-03-24,Foundation,Beauty,North,65.7,1,5.9,0.1,PayPal
+ORD-1906,CUST-137,2023-01-26,Desk,Home & Furniture,East,2145,5,484.33,0,UPI
+ORD-1907,CUST-428,2023-01-07,Tablet,Electronics,Central,1812.2,4,384.77,0.15,UPI
+ORD-1908,CUST-169,2023-10-23,Foundation,Beauty,East,36.8,1,4.41,0.2,PayPal
+ORD-1909,CUST-256,2023-05-19,Sneakers,Clothing,West,122.4,1,22.62,0.1,Cash
+ORD-1910,CUST-223,2023-09-20,Headphones,Electronics,Central,655.2,1,114.38,0.2,Cash
+ORD-1911,CUST-243,2023-11-09,Foundation,Beauty,Central,48.45,3,10.36,0.05,PayPal
+ORD-1912,CUST-102,2023-06-04,Tablet,Electronics,Central,418.2,2,105.3,0.15,Credit Card
+ORD-1913,CUST-444,2023-05-27,Sweater,Clothing,West,372.0,5,70.56,0.2,Credit Card
+ORD-1914,CUST-289,2023-04-18,Laptop,Electronics,South,4440,5,618.79,0,Cash
+ORD-1915,CUST-335,2023-12-29,Face Cream,Beauty,East,360.0,5,42.61,0.1,Cash
+ORD-1916,CUST-371,2023-02-25,Tablet,Electronics,Central,1236.6,3,91.72,0.1,Credit Card
+ORD-1917,CUST-267,2023-07-09,Office Chair,Home & Furniture,Central,762,3,150.48,0,Credit Card
+ORD-1918,CUST-240,2023-03-22,Desk,Home & Furniture,West,347.7,1,90.14,0.05,Credit Card
+ORD-1919,CUST-387,2023-03-02,Sneakers,Clothing,North,118.8,3,11.71,0.1,UPI
+ORD-1920,CUST-496,2023-02-16,Laptop,Electronics,North,218.5,1,13.35,0.05,Cash
+ORD-1921,CUST-199,2023-10-14,Lamp,Home & Furniture,North,636.5,5,123.73,0.05,UPI
+ORD-1922,CUST-352,2023-05-05,Shampoo,Beauty,West,122,2,17.58,0,Debit Card
+ORD-1923,CUST-187,2023-02-10,Laptop,Electronics,East,666.0,1,178.63,0.1,Debit Card
+ORD-1924,CUST-401,2023-07-02,Smartwatch,Electronics,West,2329.2,2,448.6,0.1,Credit Card
+ORD-1925,CUST-131,2023-06-04,Foundation,Beauty,North,342.0,4,77.39,0.1,PayPal
+ORD-1926,CUST-297,2023-04-27,Office Chair,Home & Furniture,North,335,1,39.19,0,Credit Card
+ORD-1927,CUST-406,2023-06-23,Tablet,Electronics,East,1472.5,2,196.38,0.05,PayPal
+ORD-1928,CUST-273,2023-12-05,Sneakers,Clothing,East,139.4,4,9.04,0.15,UPI
+ORD-1929,CUST-233,2023-03-22,Lamp,Home & Furniture,Central,131.2,2,10.0,0.2,Credit Card
+ORD-1930,CUST-107,2023-12-04,Headphones,Electronics,West,2400.0,4,418.2,0.2,Debit Card
+ORD-1931,CUST-114,2023-09-03,Office Chair,Home & Furniture,West,1660.6,4,121.76,0.05,Debit Card
+ORD-1932,CUST-166,2023-01-15,Bookshelf,Home & Furniture,North,635,5,37.53,0,Cash
+ORD-1933,CUST-223,2023-12-02,Sneakers,Clothing,West,355,5,48.56,0,PayPal
+ORD-1934,CUST-192,2023-04-14,Tablet,Electronics,West,1765.1,2,489.2,0.05,Credit Card
+ORD-1935,CUST-230,2023-03-25,Laptop,Electronics,Central,1472.0,4,282.0,0.2,PayPal
+ORD-1936,CUST-287,2023-11-16,Bookshelf,Home & Furniture,South,207.4,1,19.44,0.15,Debit Card
+ORD-1937,CUST-405,2023-05-07,Office Chair,Home & Furniture,Central,76.8,1,13.19,0.2,PayPal
+ORD-1938,CUST-400,2023-09-20,Smartphone,Electronics,East,1922.7,3,251.31,0.15,Credit Card
+ORD-1939,CUST-405,2023-07-10,Desk,Home & Furniture,West,862,2,159.3,0,Credit Card
+ORD-1940,CUST-174,2023-10-11,T-Shirt,Clothing,East,625,5,46.86,0,UPI
+ORD-1941,CUST-419,2023-12-21,Lipstick,Beauty,West,160,5,40.52,0,PayPal
+ORD-1942,CUST-354,2023-05-08,T-Shirt,Clothing,East,74.4,1,19.94,0.2,UPI
+ORD-1943,CUST-176,2023-03-13,Smartwatch,Electronics,South,1401,3,374.66,0,PayPal
+ORD-1944,CUST-399,2023-02-07,Office Chair,Home & Furniture,East,647.7,2,81.46,0.15,UPI
+ORD-1945,CUST-321,2023-08-25,Smartphone,Electronics,Central,109,1,28.36,0,Debit Card
+ORD-1946,CUST-471,2023-08-10,Desk,Home & Furniture,East,205.2,4,51.66,0.1,UPI
+ORD-1947,CUST-413,2023-03-16,Shampoo,Beauty,South,291.2,4,66.3,0.2,UPI
+ORD-1948,CUST-167,2023-12-15,Bookshelf,Home & Furniture,East,1004.7,3,293.19,0.15,Cash
+ORD-1949,CUST-273,2023-11-02,Headphones,Electronics,West,2202.1,2,297.22,0.05,Credit Card
+ORD-1950,CUST-154,2023-01-07,Sneakers,Clothing,South,268.2,2,22.06,0.1,Debit Card
+ORD-1951,CUST-150,2023-06-25,Bookshelf,Home & Furniture,East,1616,4,341.35,0,Debit Card
+ORD-1952,CUST-430,2023-05-26,Smartwatch,Electronics,Central,3020,5,887.1,0,PayPal
+ORD-1953,CUST-137,2023-05-24,Tablet,Electronics,West,4688.6,4,1104.47,0.15,Debit Card
+ORD-1954,CUST-422,2023-08-04,T-Shirt,Clothing,Central,169.2,4,49.29,0.1,Cash
+ORD-1955,CUST-290,2023-06-16,Lipstick,Beauty,East,81.0,1,11.92,0.1,UPI
+ORD-1956,CUST-345,2023-10-01,Headphones,Electronics,East,3128.85,3,692.83,0.15,PayPal
+ORD-1957,CUST-368,2023-01-03,Office Chair,Home & Furniture,North,480.7,2,92.56,0.05,Debit Card
+ORD-1958,CUST-354,2023-06-16,Lamp,Home & Furniture,Central,845.5,2,223.21,0.05,Cash
+ORD-1959,CUST-494,2023-11-17,Lamp,Home & Furniture,East,665,5,76.3,0,Cash
+ORD-1960,CUST-444,2023-07-07,Lipstick,Beauty,Central,38.95,1,10.05,0.05,PayPal
+ORD-1961,CUST-367,2023-05-29,Sofa,Home & Furniture,South,288.0,1,32.11,0.1,Debit Card
+ORD-1962,CUST-144,2023-05-25,Face Cream,Beauty,Central,152.0,5,39.89,0.05,PayPal
+ORD-1963,CUST-147,2023-11-25,Tablet,Electronics,East,1872.45,3,527.34,0.05,PayPal
+ORD-1964,CUST-398,2023-12-02,Desk,Home & Furniture,East,1529.5,5,276.93,0.05,Debit Card
+ORD-1965,CUST-409,2023-08-24,Face Cream,Beauty,East,118.8,4,26.47,0.1,Debit Card
+ORD-1966,CUST-341,2023-03-01,Desk,Home & Furniture,South,208.05,1,44.96,0.05,PayPal
+ORD-1967,CUST-224,2023-07-26,Laptop,Electronics,East,5266.8,4,269.92,0.05,PayPal
+ORD-1968,CUST-220,2023-04-08,Jacket,Clothing,North,18.9,1,1.14,0.1,Credit Card
+ORD-1969,CUST-450,2023-12-16,Lipstick,Beauty,North,92.8,2,14.06,0.2,Credit Card
+ORD-1970,CUST-469,2023-11-16,Shampoo,Beauty,North,108.8,4,12.65,0.15,Credit Card
+ORD-1971,CUST-359,2023-08-15,Sweater,Clothing,West,171.0,5,37.58,0.05,Cash
+ORD-1972,CUST-446,2023-09-16,Bookshelf,Home & Furniture,Central,1717.6,4,255.5,0.05,UPI
+ORD-1973,CUST-454,2023-05-01,Smartphone,Electronics,West,2185.6,4,292.37,0.2,Credit Card
+ORD-1974,CUST-459,2023-05-07,Lamp,Home & Furniture,Central,274.4,1,18.96,0.2,Cash
+ORD-1975,CUST-309,2023-07-01,Desk,Home & Furniture,Central,1052.0,5,148.85,0.2,PayPal
+ORD-1976,CUST-275,2023-01-13,Face Cream,Beauty,North,217.6,4,21.46,0.2,UPI
+ORD-1977,CUST-140,2023-04-03,Jacket,Clothing,West,63,1,15.09,0,Cash
+ORD-1978,CUST-470,2023-04-05,Sweater,Clothing,Central,447,3,98.86,0,Credit Card
+ORD-1979,CUST-140,2023-12-10,Sweater,Clothing,Central,549.0,5,112.24,0.1,PayPal
+ORD-1980,CUST-361,2023-07-04,Lamp,Home & Furniture,East,61.6,1,15.71,0.2,Credit Card
+ORD-1981,CUST-239,2023-01-26,Tablet,Electronics,East,2055.6,2,454.88,0.1,Credit Card
+ORD-1982,CUST-268,2023-08-08,Jeans,Clothing,West,248,2,69.88,0,PayPal
+ORD-1983,CUST-422,2023-08-23,Face Cream,Beauty,North,118.4,2,9.08,0.2,Debit Card
+ORD-1984,CUST-195,2023-08-19,Face Cream,Beauty,East,175.95,3,36.63,0.15,PayPal
+ORD-1985,CUST-165,2023-11-10,Smartwatch,Electronics,West,2276.2,4,385.78,0.05,Debit Card
+ORD-1986,CUST-263,2023-10-29,Smartwatch,Electronics,South,667.85,1,183.75,0.05,Debit Card
+ORD-1987,CUST-259,2023-07-05,Jacket,Clothing,West,204.0,2,28.92,0.15,Credit Card
+ORD-1988,CUST-175,2023-06-16,Sneakers,Clothing,Central,198.0,2,50.81,0.1,Debit Card
+ORD-1989,CUST-114,2023-10-21,Laptop,Electronics,Central,5535.0,5,703.03,0.1,Credit Card
+ORD-1990,CUST-136,2023-10-02,Bookshelf,Home & Furniture,North,472.15,1,95.15,0.05,PayPal
+ORD-1991,CUST-280,2023-08-02,Shampoo,Beauty,Central,81,3,13.04,0,Debit Card
+ORD-1992,CUST-144,2023-10-13,Face Cream,Beauty,North,137.75,5,29.93,0.05,Debit Card
+ORD-1993,CUST-356,2023-09-08,Bookshelf,Home & Furniture,North,385.2,4,89.45,0.1,Credit Card
+ORD-1994,CUST-210,2023-05-23,Sneakers,Clothing,West,28.05,1,1.79,0.15,Credit Card
+ORD-1995,CUST-497,2023-09-14,Foundation,Beauty,North,285.0,4,42.85,0.05,Credit Card
+ORD-1996,CUST-125,2023-10-02,Lipstick,Beauty,Central,81.0,2,17.95,0.1,PayPal
+ORD-1997,CUST-404,2023-03-29,Jacket,Clothing,Central,505,5,73.31,0,Debit Card
+ORD-1998,CUST-446,2023-11-27,Face Cream,Beauty,North,80.75,5,17.75,0.05,PayPal
+ORD-1999,CUST-360,2023-01-09,Perfume,Beauty,East,188.7,3,22.15,0.15,UPI
+ORD-2000,CUST-302,2023-03-12,Desk,Home & Furniture,West,713.6,2,54.78,0.2,Credit Card
